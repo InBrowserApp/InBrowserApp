@@ -41,9 +41,13 @@ export function calculate(input: Input, unit: Unit, lang: string) {
   function read(key: Field, scale: bigint, max: number, problem: Problem) {
     const raw = input[key].trim()
     if (!raw) return key === "shrink" ? 0 : undefined
-    const text =
-      key === "shrink" ? raw.replace(/^[%٪％]\s*|\s*[%٪％]$/, "") : raw
-    const parsed = raw.length <= 32 ? parseUnsignedQuantity(text, lang) : null
+    const parsed =
+      raw.length <= 32
+        ? parseUnsignedQuantity(
+            key === "shrink" ? raw.replace(/^[%٪％]|[%٪％]$/, "") : raw,
+            lang
+          )
+        : null
     if (parsed?.kind === "valid") {
       const { numerator, denominator } = parsed.value
       const scaled = numerator * scale

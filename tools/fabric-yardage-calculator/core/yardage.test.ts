@@ -70,3 +70,12 @@ test("allows the percent sign on either side of a shrinkage rate", () => {
     calculate({ ...example("in"), shrink: "%" }, "in", "en").errors.shrink
   ).toBe("percent")
 })
+test("rejects excessively long percentage input before parsing", () => {
+  expect(
+    calculate(
+      { ...example("cm"), shrink: "5" + " ".repeat(20000) + "x" },
+      "cm",
+      "en"
+    ).errors.shrink
+  ).toBe("percent")
+})
