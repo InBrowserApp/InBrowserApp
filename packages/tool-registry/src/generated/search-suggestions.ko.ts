@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "운동 중 발한량 계산기",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "수영 페이스 계산기",
     slug: "swim-pace-calculator",

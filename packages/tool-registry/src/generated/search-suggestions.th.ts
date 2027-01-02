@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณอัตราการเสียเหงื่อ",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "เครื่องคำนวณเพซว่ายน้ำ",
     slug: "swim-pace-calculator",

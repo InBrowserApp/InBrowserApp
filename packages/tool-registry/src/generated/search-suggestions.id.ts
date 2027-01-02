@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Laju Keringat",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator Pace Renang",
     slug: "swim-pace-calculator",

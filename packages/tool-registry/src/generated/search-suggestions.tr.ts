@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Terleme hızı hesaplama",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Yüzme Temposu Hesaplama",
     slug: "swim-pace-calculator",
