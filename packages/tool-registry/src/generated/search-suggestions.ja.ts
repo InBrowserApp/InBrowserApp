@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用の授乳・おむつ替え記録表",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "印刷用支払い記録表",
     slug: "printable-bill-tracker",
   },

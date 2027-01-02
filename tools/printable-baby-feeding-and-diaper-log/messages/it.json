@@ -1,0 +1,21 @@
+{
+  "date": "Data",
+  "blank": "Lascia la data in bianco",
+  "unit": "Unità del biberon",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva come PDF",
+  "invalid": "Scegli una data valida o lascia il campo vuoto.",
+  "title": "Diario delle poppate e dei cambi",
+  "name": "Nome del bebè",
+  "feeds": "Poppate",
+  "changes": "Cambi di pannolino",
+  "time": "Ora",
+  "left": "Sin. (min)",
+  "right": "Des. (min)",
+  "bottle": "Biberon",
+  "wet": "Pipì",
+  "stool": "Feci",
+  "notes": "Note",
+  "handoff": "Note per chi si occuperà del bebè"
+}

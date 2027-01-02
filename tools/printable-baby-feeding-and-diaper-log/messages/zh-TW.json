@@ -1,0 +1,21 @@
+{
+  "date": "日期",
+  "blank": "日期留白",
+  "unit": "瓶餵奶量單位",
+  "paper": "紙張大小",
+  "letter": "美規 Letter",
+  "print": "列印或另存為 PDF",
+  "invalid": "請選擇有效日期，或將日期留白。",
+  "title": "餵奶與換尿布紀錄表",
+  "name": "寶寶姓名",
+  "feeds": "餵奶紀錄",
+  "changes": "換尿布紀錄",
+  "time": "時間",
+  "left": "左側（分）",
+  "right": "右側（分）",
+  "bottle": "瓶餵",
+  "wet": "小便",
+  "stool": "大便",
+  "notes": "備註",
+  "handoff": "給下一位照顧者的交接事項"
+}

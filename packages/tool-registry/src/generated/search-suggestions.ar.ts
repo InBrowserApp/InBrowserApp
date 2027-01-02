@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "سجل الرضاعة وتغيير الحفاضات للطباعة",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "جدول متابعة سداد الفواتير للطباعة",
     slug: "printable-bill-tracker",
   },

@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Still- und Wickelprotokoll zum Ausdrucken",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Jahresübersicht für Rechnungen",
     slug: "printable-bill-tracker",
   },

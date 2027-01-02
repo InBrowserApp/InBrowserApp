@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Fiche de suivi des repas et couches de bébé à imprimer",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Suivi des factures à imprimer",
     slug: "printable-bill-tracker",
   },

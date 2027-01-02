@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Tabel Menyusu dan Ganti Popok Bayi Siap Cetak",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Pelacak Tagihan Siap Cetak",
     slug: "printable-bill-tracker",
   },

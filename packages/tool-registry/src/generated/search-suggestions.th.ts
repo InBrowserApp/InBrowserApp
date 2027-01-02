@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แบบบันทึกการให้นมและเปลี่ยนผ้าอ้อมสำหรับพิมพ์",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "แบบติดตามบิลสำหรับพิมพ์",
     slug: "printable-bill-tracker",
   },

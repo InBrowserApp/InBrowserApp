@@ -1,0 +1,21 @@
+{
+  "date": "Tanggal",
+  "blank": "Kosongkan tanggal",
+  "unit": "Satuan pada botol",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal yang valid atau kosongkan kolom tanggal.",
+  "title": "Catatan menyusu dan ganti popok",
+  "name": "Nama bayi",
+  "feeds": "Pemberian susu",
+  "changes": "Ganti popok",
+  "time": "Waktu",
+  "left": "Kiri (menit)",
+  "right": "Kanan (menit)",
+  "bottle": "Botol",
+  "wet": "BAK",
+  "stool": "BAB",
+  "notes": "Catatan",
+  "handoff": "Catatan untuk pengasuh berikutnya"
+}

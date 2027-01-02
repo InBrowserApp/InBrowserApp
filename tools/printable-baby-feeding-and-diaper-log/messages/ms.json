@@ -1,0 +1,21 @@
+{
+  "date": "Tarikh",
+  "blank": "Kosongkan tarikh",
+  "unit": "Unit pada botol",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan sebagai PDF",
+  "invalid": "Pilih tarikh yang sah atau kosongkan ruangan tarikh.",
+  "title": "Rekod penyusuan dan lampin",
+  "name": "Nama bayi",
+  "feeds": "Penyusuan",
+  "changes": "Tukar lampin",
+  "time": "Masa",
+  "left": "Kiri (min)",
+  "right": "Kanan (min)",
+  "bottle": "Botol",
+  "wet": "Kencing",
+  "stool": "Najis",
+  "notes": "Catatan",
+  "handoff": "Catatan untuk penjaga seterusnya"
+}

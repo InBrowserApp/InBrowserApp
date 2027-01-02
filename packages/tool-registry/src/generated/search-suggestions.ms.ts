@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Jadual Penyusuan dan Tukar Lampin Bayi untuk Dicetak",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Penjejak Bil untuk Dicetak",
     slug: "printable-bill-tracker",
   },

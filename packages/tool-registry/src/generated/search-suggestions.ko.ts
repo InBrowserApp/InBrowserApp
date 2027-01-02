@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 아기 수유·기저귀 기록표",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "인쇄용 청구서 기록표",
     slug: "printable-bill-tracker",
   },

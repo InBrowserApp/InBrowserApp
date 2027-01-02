@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Mẫu nhật ký bé bú và thay tã để in",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Bảng theo dõi hóa đơn có thể in",
     slug: "printable-bill-tracker",
   },

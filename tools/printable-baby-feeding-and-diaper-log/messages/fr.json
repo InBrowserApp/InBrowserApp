@@ -1,0 +1,21 @@
+{
+  "date": "Date",
+  "blank": "Laisser la date en blanc",
+  "unit": "Unité du biberon",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Choisissez une date valide ou laissez le champ vide.",
+  "title": "Suivi des repas et des couches",
+  "name": "Prénom du bébé",
+  "feeds": "Tétées et biberons",
+  "changes": "Changes",
+  "time": "Heure",
+  "left": "Gauche (min)",
+  "right": "Droite (min)",
+  "bottle": "Biberon",
+  "wet": "Urines",
+  "stool": "Selles",
+  "notes": "Notes",
+  "handoff": "Notes pour la personne qui prend le relais"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "Dato",
+  "blank": "La datoen stå tom",
+  "unit": "Måleenhet for flaske",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en gyldig dato eller la feltet stå tomt.",
+  "title": "Mat- og bleielogg",
+  "name": "Barnets navn",
+  "feeds": "Måltider",
+  "changes": "Bleieskift",
+  "time": "Tid",
+  "left": "Venstre (min)",
+  "right": "Høyre (min)",
+  "bottle": "Flaske",
+  "wet": "Urin",
+  "stool": "Avføring",
+  "notes": "Notater",
+  "handoff": "Beskjed til den som overtar"
+}

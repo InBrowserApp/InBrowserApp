@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir bebek beslenme ve bez takip çizelgesi",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir Fatura Takip Çizelgesi",
     slug: "printable-bill-tracker",
   },

@@ -163799,6 +163799,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-baby-feeding-and-diaper-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "baby",
+    tags: [
+      "printable baby feeding and diaper log",
+      "newborn feeding chart",
+      "breastfeeding log",
+      "bottle feeding tracker",
+      "diaper change chart",
+      "nappy changes",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل الرضاعة وتغيير الحفاضات للطباعة",
+        description:
+          "اطبعي سجلًا يوميًا للمولود بجدولين منفصلين على صفحة A4 أو US Letter. دوّني مدة الرضاعة من كل ثدي وكمية الحليب من الزجاجة ووجود بول أو براز عند تغيير الحفاض.",
+      },
+      de: {
+        name: "Still- und Wickelprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Tagesprotokoll für dein Neugeborenes mit zwei Tabellen auf einer Seite im Format A4 oder US Letter. Notiere Stilldauer, Trinkmenge aus der Flasche und Windeln mit Urin oder Stuhl.",
+      },
+      en: {
+        name: "Printable Baby Feeding and Diaper Log",
+        description:
+          "Print a daily newborn log with separate feeding and diaper charts. Track nursing minutes, bottle amounts and wet or dirty diapers on one A4 or US Letter page.",
+      },
+      es: {
+        name: "Registro de tomas y pañales para imprimir",
+        description:
+          "Imprime una hoja diaria para tu bebé con dos tablas. Anota los minutos de lactancia, las cantidades de biberón y los pañales con orina o heces en una página A4 o Carta.",
+      },
+      fr: {
+        name: "Fiche de suivi des repas et couches de bébé à imprimer",
+        description:
+          "Imprimez une fiche quotidienne avec deux tableaux sur une page A4 ou US Letter. Notez la durée des tétées, les quantités bues au biberon et les couches avec urines ou selles.",
+      },
+      he: {
+        name: "טבלת מעקב האכלות וחיתולים להדפסה",
+        description:
+          "הדפיסו דף מעקב יומי לתינוק עם טבלאות נפרדות להאכלות ולהחלפות חיתולים. רשמו דקות הנקה, כמות חלב מהבקבוק ושתן או צואה בחיתול בדף A4 או US Letter אחד.",
+      },
+      hi: {
+        name: "शिशु की फ़ीडिंग और डायपर का प्रिंट करने योग्य चार्ट",
+        description:
+          "नवजात के लिए एक A4 या US Letter पेज पर दो अलग चार्ट प्रिंट करें। रोज़ स्तनपान का समय, बोतल से पिए दूध की मात्रा और डायपर में पेशाब या मल का रिकॉर्ड रखें।",
+      },
+      id: {
+        name: "Tabel Menyusu dan Ganti Popok Bayi Siap Cetak",
+        description:
+          "Cetak dua tabel harian untuk bayi baru lahir di satu lembar A4 atau US Letter. Catat lama menyusu, volume susu dari botol, serta buang air kecil dan besar saat ganti popok.",
+      },
+      it: {
+        name: "Diario delle poppate e dei cambi da stampare",
+        description:
+          "Stampa due tabelle giornaliere su una pagina A4 o US Letter per annotare i minuti di allattamento al seno, le quantità bevute dal biberon e i pannolini con pipì o feci.",
+      },
+      ja: {
+        name: "印刷用の授乳・おむつ替え記録表",
+        description:
+          "新生児の1日をA4または米国レターの用紙1枚に記録。授乳とおむつ替えを別々の表に分け、左右の授乳時間、哺乳びんで飲んだ量、おしっことうんちを記入できます。",
+      },
+      ko: {
+        name: "인쇄용 아기 수유·기저귀 기록표",
+        description:
+          "신생아의 하루 수유와 기저귀 교체 내역을 A4 또는 미국 레터 용지 한 장에 따로 기록하세요. 양쪽 모유 수유 시간, 젖병으로 먹은 양, 소변과 대변을 적을 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Penyusuan dan Tukar Lampin Bayi untuk Dicetak",
+        description:
+          "Cetak dua jadual harian bayi baru lahir pada satu helaian A4 atau US Letter. Catat tempoh penyusuan, jumlah susu yang diminum daripada botol serta air kencing atau najis dalam lampin.",
+      },
+      nl: {
+        name: "Voedings- en luierlogboek om te printen",
+        description:
+          "Print een dagoverzicht voor je pasgeboren baby op één vel A4 of US Letter. Noteer in aparte tabellen de tijd aan de borst, de hoeveelheid flesvoeding en plas- en poepluiers.",
+      },
+      no: {
+        name: "Mat- og bleielogg til utskrift",
+        description:
+          "Skriv ut en dagslogg for den nyfødte på ett ark i A4 eller US Letter. Før ammetid og flaskemengde i én tabell og bleieskift med urin eller avføring i en annen.",
+      },
+      pl: {
+        name: "Dzienniczek karmień i zmian pieluch do druku",
+        description:
+          "Wydrukuj dzienną kartę dla noworodka na jednej stronie A4 lub US Letter. W osobnych tabelach zapisuj czas karmienia piersią, ilość mleka wypitego z butelki i zmiany pieluch z moczem lub stolcem.",
+      },
+      pt: {
+        name: "Registro de mamadas e fraldas para imprimir",
+        description:
+          "Imprima um registro diário do bebê com duas tabelas em uma página A4 ou Carta. Anote os minutos em cada mama, o volume tomado na mamadeira e as fraldas com xixi ou cocô.",
+      },
+      ru: {
+        name: "Дневник кормлений и смены подгузников для печати",
+        description:
+          "Распечатайте дневник новорождённого за день на одном листе A4 или US Letter. В отдельных таблицах отмечайте время у груди, объём выпитого из бутылочки, мочеиспускание и стул.",
+      },
+      sv: {
+        name: "Mat- och blöjlogg att skriva ut",
+        description:
+          "Skriv ut en dagslogg för din nyfödda på en sida i A4 eller US Letter. Anteckna amningstid och flaskmängd i en tabell och blöjbyten med kiss eller bajs i en annan.",
+      },
+      th: {
+        name: "แบบบันทึกการให้นมและเปลี่ยนผ้าอ้อมสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกประจำวันของทารกแรกเกิดบนกระดาษ A4 หรือ US Letter หน้าเดียว แยกตารางจดเวลาดูดนมแต่ละข้าง ปริมาณนมที่กินจากขวด และการขับถ่ายทุกครั้งที่เปลี่ยนผ้าอ้อม",
+      },
+      tr: {
+        name: "Yazdırılabilir bebek beslenme ve bez takip çizelgesi",
+        description:
+          "Emzirme süresini, biberonla içilen miktarı ve bezde idrar veya kaka olup olmadığını iki ayrı tabloya kaydedin. Günlük çizelgeyi tek sayfa A4 veya US Letter olarak yazdırın.",
+      },
+      vi: {
+        name: "Mẫu nhật ký bé bú và thay tã để in",
+        description:
+          "In nhật ký hằng ngày cho bé sơ sinh trên một trang A4 hoặc US Letter. Hai bảng riêng giúp ghi số phút bú mỗi bên, lượng sữa bú bình và tình trạng đi tiểu, đi ngoài khi thay tã.",
+      },
+      "zh-CN": {
+        name: "可打印的宝宝喂奶和换尿布记录表",
+        description:
+          "打印新生儿每日记录表，喂奶和换尿布分表记录。一张 A4 或美式 Letter 纸就能记下两侧亲喂时长、瓶喂奶量和宝宝的大小便情况。",
+      },
+      "zh-TW": {
+        name: "可列印的寶寶餵奶與換尿布紀錄表",
+        description:
+          "列印新生兒每日紀錄表，用一張 A4 或美規 Letter 紙分別記錄餵奶和換尿布的時間、兩側親餵分鐘數、瓶餵奶量及寶寶的大小便情形。",
+      },
+    },
+    relatedTools: [
+      "printable-weekly-schedule",
+      "emergency-contact-card-maker",
+      "printable-checklist-maker",
+    ],
+  },
+  {
     slug: "printable-bill-tracker",
     category: "document",
     secondaryCategories: ["finance", "pdf"],
@@ -401128,6 +401266,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-protractor",
       "printable-circle-templates",
       "dynamic-geometry",
+    ],
+  },
+  "printable-baby-feeding-and-diaper-log": {
+    slug: "printable-baby-feeding-and-diaper-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "baby",
+    tags: [
+      "printable baby feeding and diaper log",
+      "newborn feeding chart",
+      "breastfeeding log",
+      "bottle feeding tracker",
+      "diaper change chart",
+      "nappy changes",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل الرضاعة وتغيير الحفاضات للطباعة",
+        description:
+          "اطبعي سجلًا يوميًا للمولود بجدولين منفصلين على صفحة A4 أو US Letter. دوّني مدة الرضاعة من كل ثدي وكمية الحليب من الزجاجة ووجود بول أو براز عند تغيير الحفاض.",
+      },
+      de: {
+        name: "Still- und Wickelprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Tagesprotokoll für dein Neugeborenes mit zwei Tabellen auf einer Seite im Format A4 oder US Letter. Notiere Stilldauer, Trinkmenge aus der Flasche und Windeln mit Urin oder Stuhl.",
+      },
+      en: {
+        name: "Printable Baby Feeding and Diaper Log",
+        description:
+          "Print a daily newborn log with separate feeding and diaper charts. Track nursing minutes, bottle amounts and wet or dirty diapers on one A4 or US Letter page.",
+      },
+      es: {
+        name: "Registro de tomas y pañales para imprimir",
+        description:
+          "Imprime una hoja diaria para tu bebé con dos tablas. Anota los minutos de lactancia, las cantidades de biberón y los pañales con orina o heces en una página A4 o Carta.",
+      },
+      fr: {
+        name: "Fiche de suivi des repas et couches de bébé à imprimer",
+        description:
+          "Imprimez une fiche quotidienne avec deux tableaux sur une page A4 ou US Letter. Notez la durée des tétées, les quantités bues au biberon et les couches avec urines ou selles.",
+      },
+      he: {
+        name: "טבלת מעקב האכלות וחיתולים להדפסה",
+        description:
+          "הדפיסו דף מעקב יומי לתינוק עם טבלאות נפרדות להאכלות ולהחלפות חיתולים. רשמו דקות הנקה, כמות חלב מהבקבוק ושתן או צואה בחיתול בדף A4 או US Letter אחד.",
+      },
+      hi: {
+        name: "शिशु की फ़ीडिंग और डायपर का प्रिंट करने योग्य चार्ट",
+        description:
+          "नवजात के लिए एक A4 या US Letter पेज पर दो अलग चार्ट प्रिंट करें। रोज़ स्तनपान का समय, बोतल से पिए दूध की मात्रा और डायपर में पेशाब या मल का रिकॉर्ड रखें।",
+      },
+      id: {
+        name: "Tabel Menyusu dan Ganti Popok Bayi Siap Cetak",
+        description:
+          "Cetak dua tabel harian untuk bayi baru lahir di satu lembar A4 atau US Letter. Catat lama menyusu, volume susu dari botol, serta buang air kecil dan besar saat ganti popok.",
+      },
+      it: {
+        name: "Diario delle poppate e dei cambi da stampare",
+        description:
+          "Stampa due tabelle giornaliere su una pagina A4 o US Letter per annotare i minuti di allattamento al seno, le quantità bevute dal biberon e i pannolini con pipì o feci.",
+      },
+      ja: {
+        name: "印刷用の授乳・おむつ替え記録表",
+        description:
+          "新生児の1日をA4または米国レターの用紙1枚に記録。授乳とおむつ替えを別々の表に分け、左右の授乳時間、哺乳びんで飲んだ量、おしっことうんちを記入できます。",
+      },
+      ko: {
+        name: "인쇄용 아기 수유·기저귀 기록표",
+        description:
+          "신생아의 하루 수유와 기저귀 교체 내역을 A4 또는 미국 레터 용지 한 장에 따로 기록하세요. 양쪽 모유 수유 시간, 젖병으로 먹은 양, 소변과 대변을 적을 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Penyusuan dan Tukar Lampin Bayi untuk Dicetak",
+        description:
+          "Cetak dua jadual harian bayi baru lahir pada satu helaian A4 atau US Letter. Catat tempoh penyusuan, jumlah susu yang diminum daripada botol serta air kencing atau najis dalam lampin.",
+      },
+      nl: {
+        name: "Voedings- en luierlogboek om te printen",
+        description:
+          "Print een dagoverzicht voor je pasgeboren baby op één vel A4 of US Letter. Noteer in aparte tabellen de tijd aan de borst, de hoeveelheid flesvoeding en plas- en poepluiers.",
+      },
+      no: {
+        name: "Mat- og bleielogg til utskrift",
+        description:
+          "Skriv ut en dagslogg for den nyfødte på ett ark i A4 eller US Letter. Før ammetid og flaskemengde i én tabell og bleieskift med urin eller avføring i en annen.",
+      },
+      pl: {
+        name: "Dzienniczek karmień i zmian pieluch do druku",
+        description:
+          "Wydrukuj dzienną kartę dla noworodka na jednej stronie A4 lub US Letter. W osobnych tabelach zapisuj czas karmienia piersią, ilość mleka wypitego z butelki i zmiany pieluch z moczem lub stolcem.",
+      },
+      pt: {
+        name: "Registro de mamadas e fraldas para imprimir",
+        description:
+          "Imprima um registro diário do bebê com duas tabelas em uma página A4 ou Carta. Anote os minutos em cada mama, o volume tomado na mamadeira e as fraldas com xixi ou cocô.",
+      },
+      ru: {
+        name: "Дневник кормлений и смены подгузников для печати",
+        description:
+          "Распечатайте дневник новорождённого за день на одном листе A4 или US Letter. В отдельных таблицах отмечайте время у груди, объём выпитого из бутылочки, мочеиспускание и стул.",
+      },
+      sv: {
+        name: "Mat- och blöjlogg att skriva ut",
+        description:
+          "Skriv ut en dagslogg för din nyfödda på en sida i A4 eller US Letter. Anteckna amningstid och flaskmängd i en tabell och blöjbyten med kiss eller bajs i en annan.",
+      },
+      th: {
+        name: "แบบบันทึกการให้นมและเปลี่ยนผ้าอ้อมสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกประจำวันของทารกแรกเกิดบนกระดาษ A4 หรือ US Letter หน้าเดียว แยกตารางจดเวลาดูดนมแต่ละข้าง ปริมาณนมที่กินจากขวด และการขับถ่ายทุกครั้งที่เปลี่ยนผ้าอ้อม",
+      },
+      tr: {
+        name: "Yazdırılabilir bebek beslenme ve bez takip çizelgesi",
+        description:
+          "Emzirme süresini, biberonla içilen miktarı ve bezde idrar veya kaka olup olmadığını iki ayrı tabloya kaydedin. Günlük çizelgeyi tek sayfa A4 veya US Letter olarak yazdırın.",
+      },
+      vi: {
+        name: "Mẫu nhật ký bé bú và thay tã để in",
+        description:
+          "In nhật ký hằng ngày cho bé sơ sinh trên một trang A4 hoặc US Letter. Hai bảng riêng giúp ghi số phút bú mỗi bên, lượng sữa bú bình và tình trạng đi tiểu, đi ngoài khi thay tã.",
+      },
+      "zh-CN": {
+        name: "可打印的宝宝喂奶和换尿布记录表",
+        description:
+          "打印新生儿每日记录表，喂奶和换尿布分表记录。一张 A4 或美式 Letter 纸就能记下两侧亲喂时长、瓶喂奶量和宝宝的大小便情况。",
+      },
+      "zh-TW": {
+        name: "可列印的寶寶餵奶與換尿布紀錄表",
+        description:
+          "列印新生兒每日紀錄表，用一張 A4 或美規 Letter 紙分別記錄餵奶和換尿布的時間、兩側親餵分鐘數、瓶餵奶量及寶寶的大小便情形。",
+      },
+    },
+    relatedTools: [
+      "printable-weekly-schedule",
+      "emergency-contact-card-maker",
+      "printable-checklist-maker",
     ],
   },
   "printable-bill-tracker": {

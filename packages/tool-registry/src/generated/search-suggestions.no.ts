@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Mat- og bleielogg til utskrift",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Årlig regningsoversikt til utskrift",
     slug: "printable-bill-tracker",
   },

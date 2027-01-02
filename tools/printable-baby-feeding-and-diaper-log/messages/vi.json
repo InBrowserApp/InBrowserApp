@@ -1,0 +1,21 @@
+{
+  "date": "Ngày",
+  "blank": "Để trống ngày",
+  "unit": "Đơn vị đo sữa bú bình",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày hợp lệ hoặc để trống ngày.",
+  "title": "Nhật ký bé bú và thay tã",
+  "name": "Tên bé",
+  "feeds": "Các cữ bú",
+  "changes": "Thay tã",
+  "time": "Giờ",
+  "left": "Trái (phút)",
+  "right": "Phải (phút)",
+  "bottle": "Bú bình",
+  "wet": "Tè",
+  "stool": "Ị",
+  "notes": "Ghi chú",
+  "handoff": "Lời nhắn cho người chăm bé tiếp theo"
+}

@@ -1,0 +1,21 @@
+{
+  "date": "日期",
+  "blank": "日期留空",
+  "unit": "瓶喂奶量单位",
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "print": "打印或保存为 PDF",
+  "invalid": "请选择有效日期，或将日期留空。",
+  "title": "喂奶和换尿布记录表",
+  "name": "宝宝姓名",
+  "feeds": "喂奶记录",
+  "changes": "换尿布记录",
+  "time": "时间",
+  "left": "左侧（分）",
+  "right": "右侧（分）",
+  "bottle": "瓶喂",
+  "wet": "小便",
+  "stool": "大便",
+  "notes": "备注",
+  "handoff": "给下一位照护人的留言"
+}

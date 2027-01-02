@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Dzienniczek karmień i zmian pieluch do druku",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Roczna lista rachunków do druku",
     slug: "printable-bill-tracker",
   },

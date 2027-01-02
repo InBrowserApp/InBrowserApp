@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Registro de mamadas e fraldas para imprimir",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Controle de contas para imprimir",
     slug: "printable-bill-tracker",
   },

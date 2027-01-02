@@ -1593,6 +1593,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/prime-factorization-calculator/page"),
   "print-size-calculator": () => import("@tool/print-size-calculator/page"),
   "printable-3d-shape-nets": () => import("@tool/printable-3d-shape-nets/page"),
+  "printable-baby-feeding-and-diaper-log": () =>
+    import("@tool/printable-baby-feeding-and-diaper-log/page"),
   "printable-bill-tracker": () => import("@tool/printable-bill-tracker/page"),
   "printable-birthday-calendar": () =>
     import("@tool/printable-birthday-calendar/page"),

@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "טבלת מעקב האכלות וחיתולים להדפסה",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "טבלת מעקב אחר תשלום חשבונות להדפסה",
     slug: "printable-bill-tracker",
   },
