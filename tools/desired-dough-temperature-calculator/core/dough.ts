@@ -2,7 +2,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export type Unit = "C" | "F"
 export type Mode = "mix" | "calibrate"
-export type Field =
+type Field =
   | "target"
   | "actual"
   | "flour"
@@ -10,7 +10,9 @@ export type Field =
   | "starter"
   | "friction"
   | "water"
-export type Plan = Partial<Record<Field, { text: string; unit: Unit }>>
+export type Plan = Partial<
+  Record<Field, { text: string; unit: Unit; ticks?: number }>
+>
 export const example: Plan = {
   target: { text: "25", unit: "C" },
   actual: { text: "24", unit: "C" },
@@ -20,12 +22,9 @@ export const example: Plan = {
   water: { text: "23", unit: "C" },
 }
 
-// Temperatures are hundredths of a degree. Differences have no zero-point shift.
-function convert(n: number, unit: Unit, difference: boolean) {
-  const offset = difference ? 0 : 3200
-  return unit === "F"
-    ? Math.round((n * 9) / 5) + offset
-    : Math.round(((n - offset) * 5) / 9)
+// One tick is 1/900 °C. Both 0.01 °C and 0.01 °F are whole ticks.
+function hundredths(ticks: number, unit: Unit, difference: boolean) {
+  return unit === "C" ? ticks / 9 : ticks / 5 + (difference ? 0 : 3200)
 }
 
 export function calculate(plan: Plan, mode: Mode, unit: Unit, lang: string) {
@@ -41,7 +40,7 @@ export function calculate(plan: Plan, mode: Mode, unit: Unit, lang: string) {
     maximumFractionDigits: 2,
     useGrouping: false,
   }).format
-  const show = (v: number) => format((v || 0) / 100)
+  const show = (v: number) => format(Math.round(v) / 100 || 0)
   const inputs = fields.map((k) => {
     const saved = plan[k]
     const text = saved?.text ?? ""
@@ -57,13 +56,19 @@ export function calculate(plan: Plan, mode: Mode, unit: Unit, lang: string) {
       parsed.kind === "valid" && /^[+-]?\d+(?:\.\d{0,2})?$/.test(parsed.value)
         ? Math.round(Number(parsed.value) * 100)
         : NaN
-    const change = saved?.unit !== unit && Number.isSafeInteger(number)
-    const value = change ? convert(number, unit, delta) : number
+    const ticks =
+      saved?.ticks ??
+      (saved?.unit === "F" ? (number - (delta ? 0 : 3200)) * 5 : number * 9)
+    const value = hundredths(ticks, unit, delta)
     const invalid = !!raw && !(value >= min * 100 && value <= max * 100)
     return {
       k,
-      text: change ? show(value) : text,
+      text:
+        saved?.unit !== unit && Number.isSafeInteger(ticks)
+          ? show(value)
+          : text,
       value,
+      ticks,
       invalid,
       min: format(min),
       max: format(max),
@@ -71,30 +76,34 @@ export function calculate(plan: Plan, mode: Mode, unit: Unit, lang: string) {
   })
   const active = inputs.filter((i) => i.k !== "starter" || i.text.trim())
   if (active.some((i) => i.invalid || !i.text.trim())) return { inputs }
-  const [dough, ...terms] = active.map((i) => i.value)
+  const [dough, ...terms] = active
   const count = terms.length
-  const result = count * dough! - terms.reduce((a, b) => a + b)
+  const ticks =
+    count * dough!.ticks - terms.reduce((sum, i) => sum + i.ticks, 0)
+  const result = hundredths(ticks, unit, !mix)
   const term = (v: number) => (v < 0 ? "(" + show(v) + ")" : show(v))
   const formula = [
-    format(count) + " × " + term(dough!),
-    ...terms.map(term),
+    format(count) + " × " + term(dough!.value),
+    ...terms.map((i) => term(i.value)),
   ].join(" − ")
   const other = unit === "C" ? "F" : "C"
   const note: "offset" | "cold" | "hot" | "check" = !mix
     ? "offset"
-    : result <= (unit === "C" ? 0 : 3200)
+    : ticks <= 0
       ? "cold"
-      : result > (unit === "C" ? 4500 : 11300)
+      : ticks > 45 * 900
         ? "hot"
         : "check"
   return {
     inputs,
     result: {
       formula,
+      ticks,
+      approximate: active.some((i) => !Number.isInteger(i.value)),
       value: show(result),
-      alternate: show(convert(result, other, !mix)) + " °" + other,
+      alternate: show(hundredths(ticks, other, !mix)) + " °" + other,
       note,
-      canApply: !mix && Math.abs(result) <= (unit === "C" ? 10000 : 18000),
+      canApply: !mix && Math.abs(ticks) <= 100 * 900,
     },
   }
 }

@@ -31,13 +31,18 @@ export default function DesiredDoughTemperatureCalculator({
   const mix = mode === "mix"
   const title = m[mix ? "water" : "friction"]
   const suffix = " °" + unit
+  const isolate = (s: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
+  const equation = r
+    ? r.formula + (r.approximate ? " ≈ " : " = ") + r.value + suffix
+    : ""
   const copy = r
     ? [
-        title + " — " + r.value + suffix + " (" + r.alternate + ")",
-        r.formula + " = " + r.value + suffix,
+        title + " — " + isolate(r.value + suffix + " (" + r.alternate + ")"),
+        isolate(equation),
         ...inputs
           .filter((i) => i.text.trim())
-          .map((i) => m[i.k] + " — " + i.text.trim() + suffix),
+          .map((i) => m[i.k] + " — " + isolate(i.text.trim() + suffix)),
         m[r.note],
       ].join("\n")
     : ""
@@ -65,13 +70,13 @@ export default function DesiredDoughTemperatureCalculator({
             ))}
           </div>
         </div>
-        <div className="grid grid-cols-2 gap-1 rounded-lg bg-muted p-1">
+        <div className="flex flex-wrap gap-1 rounded-lg bg-muted p-1">
           {(["mix", "calibrate"] as const).map((k) => (
             <Button
               key={k}
               variant={mode === k ? "default" : "ghost"}
               aria-pressed={mode === k}
-              className={action + " h-full px-2"}
+              className={action + " grow basis-auto px-2"}
               onClick={() => setMode(k)}
             >
               {m[k]}
@@ -96,7 +101,7 @@ export default function DesiredDoughTemperatureCalculator({
               <Input
                 id={id + k}
                 dir="ltr"
-                inputMode="decimal"
+                inputMode={k === "friction" ? "text" : "decimal"}
                 autoComplete="off"
                 ref={i === 0 ? first : undefined}
                 className="h-11 tabular-nums md:text-base"
@@ -119,7 +124,9 @@ export default function DesiredDoughTemperatureCalculator({
                   id={id + k + "error"}
                   className="text-sm text-destructive"
                 >
-                  {m.invalid.replace("{min}", min).replace("{max}", max)}
+                  {m.invalid
+                    .replace("{min}", isolate(min))
+                    .replace("{max}", isolate(max))}
                 </p>
               )}
             </div>
@@ -171,9 +178,7 @@ export default function DesiredDoughTemperatureCalculator({
           {r ? (
             <>
               <p className="border-t pt-4">
-                <bdi dir="ltr">
-                  {r.formula} = {r.value + suffix}
-                </bdi>
+                <bdi dir="ltr">{equation}</bdi>
               </p>
               <p
                 className={
@@ -196,8 +201,12 @@ export default function DesiredDoughTemperatureCalculator({
           <Button
             className={action}
             onClick={() => {
-              setPlan({ ...plan, friction: { text: r.value, unit } })
+              setPlan({
+                ...plan,
+                friction: { text: r.value, unit, ticks: r.ticks },
+              })
               setMode("mix")
+              requestAnimationFrame(() => first.current?.focus())
             }}
           >
             {m.apply}

@@ -75,11 +75,25 @@ test("applies the measured correction, switches scales and copies a batch", asyn
   click(m.calibrate)
   edit(m.actual, "25")
   click(m.apply)
+  await vi.waitFor(() =>
+    expect(document.activeElement).toBe(
+      screen.getByLabelText(m.target + " (°C)")
+    )
+  )
   expect(screen.getByText("23 °C")).toBeTruthy()
   click(m.copy)
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain("3 × 25 − 22 − 23 − 7 = 23 °C")
   click("°F")
+  fireEvent.change(screen.getByLabelText(m.target + " (°F)"), {
+    target: { value: "77.01" },
+  })
+  click("°C")
+  expect(screen.getByText(/≈/)).toBeTruthy()
+  click("°F")
+  fireEvent.change(screen.getByLabelText(m.target + " (°F)"), {
+    target: { value: "77" },
+  })
   expect(screen.getByText("73.4 °F")).toBeTruthy()
   click("°C")
   edit(m.target, "101")
@@ -93,4 +107,33 @@ test("applies the measured correction, switches scales and copies a batch", asyn
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("26 °C")).toBeTruthy()
+})
+
+test("preserves the freezing and high temperature thresholds across scales", () => {
+  for (const [target, room, flour, value, note] of [
+    ["20.02", "28.03", "28.03", "32", "cold"],
+    ["25.02", "12.03", "14.03", "113", "check"],
+  ] as const) {
+    expect(
+      calculate(
+        { ...example, target: c(target), room: c(room), flour: c(flour) },
+        "mix",
+        "F",
+        "en"
+      ).result
+    ).toMatchObject({ value, note, approximate: true })
+  }
+})
+
+test("isolates signed quantities and copied arithmetic in RTL", async () => {
+  const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="he" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.target + " (°C)"), {
+    target: { value: "10" },
+  })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(await screen.findByText(m.copied)).toBeTruthy()
+  expect(write.mock.calls[0]![0].replaceAll("\u200e", "")).toContain(
+    "\u20663 × 10 − 22 − 23 − 4 = -19 °C\u2069"
+  )
 })
