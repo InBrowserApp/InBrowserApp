@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de dissipateur thermique",
+  "description": "Calculez la résistance thermique maximale du dissipateur en °C/W pour un composant de puissance. Estimez la température de jonction et la marge à charge constante pour un dissipateur donné."
+}

@@ -62838,6 +62838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "heat-sink-calculator",
+    language: "ar",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "de",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "en",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "es",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "fr",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "he",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "hi",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "id",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "it",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "ja",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "ko",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "ms",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "nl",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "no",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "pl",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "pt",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "ru",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "sv",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "th",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "tr",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "vi",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "heat-sink-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "heatmap-maker",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna kylfläns",
+  "description": "Beräkna högsta tillåtna termiska resistans i °C/W för en kylfläns till en effekthalvledare. Uppskatta övergångstemperatur och marginal vid konstant belastning för en vald kylfläns."
+}

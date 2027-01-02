@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Rintangan Terma Sinki Haba",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Penjana Peta Haba",
     slug: "heatmap-maker",

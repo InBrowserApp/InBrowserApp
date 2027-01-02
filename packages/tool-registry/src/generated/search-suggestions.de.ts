@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Kühlkörper berechnen",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Heatmap erstellen",
     slug: "heatmap-maker",

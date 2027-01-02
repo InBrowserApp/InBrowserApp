@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Resistansi Termal Heatsink",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Heatmap",
     slug: "heatmap-maker",

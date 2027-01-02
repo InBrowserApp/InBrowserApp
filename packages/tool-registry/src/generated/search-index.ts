@@ -89403,6 +89403,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "heat-sink-calculator",
+    category: "science",
+    icon: "cpu",
+    tags: [
+      "heat sink calculator",
+      "heatsink sizing",
+      "thermal resistance",
+      "junction temperature",
+      "power dissipation",
+      "thermal interface",
+      "RθSA",
+      "electronics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المقاومة الحرارية للمشتت الحراري",
+        description:
+          "احسب أقصى مقاومة حرارية مسموحة للمشتت بوحدة °C/W لتبريد عنصر قدرة إلكتروني. قدّر حرارة الوصلة والهامش المتبقي عند استخدام مشتت معين تحت حمل ثابت.",
+      },
+      de: {
+        name: "Kühlkörper berechnen",
+        description:
+          "Berechne den maximalen Wärmewiderstand eines Kühlkörpers in °C/W für einen Leistungshalbleiter. Schätze die Sperrschichttemperatur und die Temperaturreserve bei konstanter Last.",
+      },
+      en: {
+        name: "Heat Sink Calculator",
+        description:
+          "Find the maximum heat sink thermal resistance in °C/W for a power device. Estimate junction temperature and margin with a candidate heat sink under steady load.",
+      },
+      es: {
+        name: "Calculadora de disipadores de calor",
+        description:
+          "Calcula la resistencia térmica máxima del disipador en °C/W para un semiconductor de potencia. Estima la temperatura de unión y el margen con un disipador concreto a carga constante.",
+      },
+      fr: {
+        name: "Calculateur de dissipateur thermique",
+        description:
+          "Calculez la résistance thermique maximale du dissipateur en °C/W pour un composant de puissance. Estimez la température de jonction et la marge à charge constante pour un dissipateur donné.",
+      },
+      he: {
+        name: "מחשבון התנגדות תרמית לגוף קירור",
+        description:
+          "חשבו את ההתנגדות התרמית המרבית של גוף קירור לרכיב הספק ביחידות °C/W. העריכו את טמפרטורת הצומת ואת המרווח עד לגבול עבור גוף קירור מסוים בעומס קבוע.",
+      },
+      hi: {
+        name: "हीट सिंक कैलकुलेटर",
+        description:
+          "पावर डिवाइस के हीट सिंक का अधिकतम तापीय प्रतिरोध °C/W में निकालें। स्थिर लोड पर चुने गए हीट सिंक के लिए जंक्शन तापमान और उसकी सीमा तक बचे अंतर का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Resistansi Termal Heatsink",
+        description:
+          "Hitung resistansi termal maksimum heatsink dalam °C/W untuk komponen daya. Perkirakan suhu junction dan selisihnya dari batas suhu untuk heatsink pilihan Anda pada beban tetap.",
+      },
+      it: {
+        name: "Calcolatore per dissipatori di calore",
+        description:
+          "Calcola la resistenza termica massima del dissipatore in °C/W per un componente di potenza. Stima la temperatura di giunzione e il margine a carico costante per il dissipatore scelto.",
+      },
+      ja: {
+        name: "ヒートシンク熱抵抗計算機",
+        description:
+          "パワー半導体に使えるヒートシンクの熱抵抗の上限を°C/Wで計算します。候補のヒートシンクで定常負荷時の接合部温度と上限までの余裕を見積もれます。",
+      },
+      ko: {
+        name: "방열판 열저항 계산기",
+        description:
+          "전력 반도체에 사용할 방열판의 최대 허용 열저항을 °C/W로 계산합니다. 후보 방열판의 열저항을 입력하면 정상 상태 부하에서 접합부 온도와 온도 여유를 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Rintangan Terma Sinki Haba",
+        description:
+          "Kira rintangan terma maksimum sinki haba dalam °C/W bagi komponen kuasa. Anggarkan suhu simpang dan margin hingga had suhu bagi sinki haba pilihan anda pada beban tetap.",
+      },
+      nl: {
+        name: "Koellichaam berekenen",
+        description:
+          "Bereken de maximale thermische weerstand van een koellichaam in °C/W voor een vermogenshalfgeleider. Schat de junctietemperatuur en de marge bij constante belasting voor een gekozen koellichaam.",
+      },
+      no: {
+        name: "Beregn kjøleribbe",
+        description:
+          "Beregn høyeste tillatte termiske motstand i °C/W for en kjøleribbe til en effekthalvleder. Anslå overgangstemperatur og margin ved konstant belastning for en valgt kjøleribbe.",
+      },
+      pl: {
+        name: "Kalkulator doboru radiatora",
+        description:
+          "Oblicz maksymalną rezystancję termiczną radiatora w °C/W dla półprzewodnika mocy. Oszacuj temperaturę złącza i zapas do wartości granicznej przy stałym obciążeniu.",
+      },
+      pt: {
+        name: "Calculadora de dissipador de calor",
+        description:
+          "Calcule a resistência térmica máxima do dissipador em °C/W para um componente de potência. Estime a temperatura de junção e a margem com o dissipador escolhido sob carga constante.",
+      },
+      ru: {
+        name: "Расчёт радиатора для силового полупроводника",
+        description:
+          "Рассчитайте предельное тепловое сопротивление радиатора в °C/Вт. Оцените температуру перехода и запас до предела при постоянной нагрузке для выбранного радиатора.",
+      },
+      sv: {
+        name: "Beräkna kylfläns",
+        description:
+          "Beräkna högsta tillåtna termiska resistans i °C/W för en kylfläns till en effekthalvledare. Uppskatta övergångstemperatur och marginal vid konstant belastning för en vald kylfläns.",
+      },
+      th: {
+        name: "เครื่องคำนวณความต้านทานความร้อนของฮีทซิงค์",
+        description:
+          "หาค่าความต้านทานความร้อนสูงสุดของฮีทซิงค์สำหรับอุปกรณ์สารกึ่งตัวนำกำลังในหน่วย °C/W ประเมินอุณหภูมิรอยต่อและส่วนเผื่อก่อนถึงขีดจำกัดเมื่อโหลดคงที่",
+      },
+      tr: {
+        name: "Soğutucu ısıl direnci hesaplama",
+        description:
+          "Güç yarı iletkeni için soğutucunun izin verilen en yüksek ısıl direncini °C/W cinsinden hesaplayın. Seçtiğiniz soğutucuyla sabit yükte jonksiyon sıcaklığını ve sıcaklık payını tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính nhiệt trở của bộ tản nhiệt",
+        description:
+          "Tính nhiệt trở tối đa của bộ tản nhiệt cho linh kiện công suất theo °C/W. Ước tính nhiệt độ mối nối và khoảng dự phòng khi dùng bộ tản nhiệt dự kiến ở tải ổn định.",
+      },
+      "zh-CN": {
+        name: "散热器热阻计算器",
+        description:
+          "计算功率器件允许的最大散热器热阻（°C/W）。输入候选散热器的热阻，估算稳态负载下的结温和温度裕量。",
+      },
+      "zh-TW": {
+        name: "散熱器熱阻計算機",
+        description:
+          "計算功率元件可接受的散熱器最大熱阻（°C/W）。輸入候選散熱器的熱阻，估算穩態負載下的接面溫度及溫度裕量。",
+      },
+    },
+  },
+  {
     slug: "heatmap-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet", "math"],

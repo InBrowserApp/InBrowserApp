@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator doboru radiatora",
+  "description": "Oblicz maksymalną rezystancję termiczną radiatora w °C/W dla półprzewodnika mocy. Oszacuj temperaturę złącza i zapas do wartości granicznej przy stałym obciążeniu."
+}

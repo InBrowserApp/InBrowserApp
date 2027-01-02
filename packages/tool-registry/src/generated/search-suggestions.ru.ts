@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Расчёт радиатора для силового полупроводника",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Генератор тепловых карт",
     slug: "heatmap-maker",

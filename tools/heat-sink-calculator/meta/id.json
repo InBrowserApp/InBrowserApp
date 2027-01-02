@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Resistansi Termal Heatsink",
+  "description": "Hitung resistansi termal maksimum heatsink dalam °C/W untuk komponen daya. Perkirakan suhu junction dan selisihnya dari batas suhu untuk heatsink pilihan Anda pada beban tetap."
+}

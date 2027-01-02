@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore per dissipatori di calore",
+  "description": "Calcola la resistenza termica massima del dissipatore in °C/W per un componente di potenza. Stima la temperatura di giunzione e il margine a carico costante per il dissipatore scelto."
+}

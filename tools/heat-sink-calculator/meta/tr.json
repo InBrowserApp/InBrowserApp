@@ -1,0 +1,4 @@
+{
+  "name": "Soğutucu ısıl direnci hesaplama",
+  "description": "Güç yarı iletkeni için soğutucunun izin verilen en yüksek ısıl direncini °C/W cinsinden hesaplayın. Seçtiğiniz soğutucuyla sabit yükte jonksiyon sıcaklığını ve sıcaklık payını tahmin edin."
+}

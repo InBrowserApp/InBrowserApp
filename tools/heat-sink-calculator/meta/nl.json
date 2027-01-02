@@ -1,0 +1,4 @@
+{
+  "name": "Koellichaam berekenen",
+  "description": "Bereken de maximale thermische weerstand van een koellichaam in °C/W voor een vermogenshalfgeleider. Schat de junctietemperatuur en de marge bij constante belasting voor een gekozen koellichaam."
+}

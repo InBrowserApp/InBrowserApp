@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính nhiệt trở của bộ tản nhiệt",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Tạo bản đồ nhiệt",
     slug: "heatmap-maker",

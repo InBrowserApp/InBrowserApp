@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de disipadores de calor",
+  "description": "Calcula la resistencia térmica máxima del disipador en °C/W para un semiconductor de potencia. Estima la temperatura de unión y el margen con un disipador concreto a carga constante."
+}

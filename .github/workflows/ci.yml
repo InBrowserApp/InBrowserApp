@@ -175,6 +175,9 @@ jobs:
 
       - name: Check internal links in built HTML
         uses: wjdp/htmltest-action@master
+        env:
+          # Collect sooner to limit peak heap growth across all localized pages.
+          GOGC: "35"
         with:
           config: .htmltest.yml
 
