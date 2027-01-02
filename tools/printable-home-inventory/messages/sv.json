@@ -1,0 +1,22 @@
+{
+  "rooms": "Rum eller utrymmen (valfritt)",
+  "hint": "Ett namn per rad. Lämna tomt för en mall som kan användas flera gånger.",
+  "example": "Prova ett exempel",
+  "sample": "Vardagsrum\nKök\nGarage",
+  "clear": "Rensa",
+  "limit": "Ange upp till 20 rum med högst 32 tecken per namn.",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "preview": "Förhandsvisa sida",
+  "print": "Skriv ut eller spara som PDF",
+  "title": "Inventarielista",
+  "room": "Rum",
+  "date": "Inventeringsdatum",
+  "item": "Föremål och beskrivning",
+  "quantity": "Antal",
+  "model": "Märke och modell",
+  "serial": "Serienummer",
+  "purchased": "Inköpsdatum",
+  "price": "Inköpspris",
+  "proof": "Foto- eller kvittonr"
+}

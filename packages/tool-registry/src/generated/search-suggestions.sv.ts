@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Inventarielista för hemmet",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Hundraruta att skriva ut",
     slug: "printable-hundreds-chart",

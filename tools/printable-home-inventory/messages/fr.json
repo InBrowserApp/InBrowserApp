@@ -1,0 +1,22 @@
+{
+  "rooms": "Pièces ou espaces (facultatif)",
+  "hint": "Un nom par ligne. Laissez la liste vide pour obtenir une fiche réutilisable.",
+  "example": "Essayer l’exemple",
+  "sample": "Salon\nCuisine\nGarage",
+  "clear": "Effacer",
+  "limit": "Saisissez jusqu’à 20 pièces, avec 32 caractères maximum par nom.",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "preview": "Page à prévisualiser",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Inventaire des biens",
+  "room": "Pièce",
+  "date": "Date de l’inventaire",
+  "item": "Objet et description",
+  "quantity": "Qté",
+  "model": "Marque et modèle",
+  "serial": "N° de série",
+  "purchased": "Date d’achat",
+  "price": "Prix payé",
+  "proof": "Réf. photo ou facture"
+}

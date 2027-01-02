@@ -1,0 +1,22 @@
+{
+  "rooms": "Pomieszczenia lub strefy (opcjonalnie)",
+  "hint": "Jedna nazwa w wierszu. Zostaw puste pole, aby uzyskać uniwersalny szablon.",
+  "example": "Wczytaj przykład",
+  "sample": "Salon\nKuchnia\nGaraż",
+  "clear": "Wyczyść",
+  "limit": "Wpisz do 20 pomieszczeń. Każda nazwa może mieć do 32 znaków.",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "preview": "Podgląd strony",
+  "print": "Drukuj lub zapisz jako PDF",
+  "title": "Spis majątku domowego",
+  "room": "Pomieszczenie",
+  "date": "Data spisu",
+  "item": "Przedmiot i opis",
+  "quantity": "Szt.",
+  "model": "Marka i model",
+  "serial": "Nr seryjny",
+  "purchased": "Data zakupu",
+  "price": "Cena zakupu",
+  "proof": "Nr zdjęcia lub paragonu"
+}

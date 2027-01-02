@@ -1,0 +1,22 @@
+{
+  "rooms": "Stanze o zone (facoltative)",
+  "hint": "Un nome per riga. Lascia vuoto l’elenco per ottenere una scheda riutilizzabile.",
+  "example": "Prova l’esempio",
+  "sample": "Soggiorno\nCucina\nGarage",
+  "clear": "Cancella",
+  "limit": "Inserisci fino a 20 stanze con un massimo di 32 caratteri per nome.",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "preview": "Pagina in anteprima",
+  "print": "Stampa o salva come PDF",
+  "title": "Inventario dei beni di casa",
+  "room": "Stanza",
+  "date": "Data dell’inventario",
+  "item": "Oggetto e descrizione",
+  "quantity": "Qtà",
+  "model": "Marca e modello",
+  "serial": "N. di serie",
+  "purchased": "Data di acquisto",
+  "price": "Prezzo pagato",
+  "proof": "Rif. foto o ricevuta"
+}

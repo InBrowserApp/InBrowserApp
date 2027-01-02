@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Daftar Inventaris Rumah Siap Cetak",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Tabel Angka 1–100 Siap Cetak",
     slug: "printable-hundreds-chart",

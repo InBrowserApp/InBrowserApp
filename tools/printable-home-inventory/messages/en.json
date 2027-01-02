@@ -1,0 +1,22 @@
+{
+  "rooms": "Rooms or areas (optional)",
+  "hint": "One name per line. Leave blank for a reusable sheet.",
+  "example": "Try example",
+  "sample": "Living room\nKitchen\nGarage",
+  "clear": "Clear",
+  "limit": "Enter up to 20 rooms, with at most 32 characters per name.",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "preview": "Preview page",
+  "print": "Print or save as PDF",
+  "title": "Home inventory",
+  "room": "Room",
+  "date": "Inventory date",
+  "item": "Item and description",
+  "quantity": "Qty",
+  "model": "Brand and model",
+  "serial": "Serial number",
+  "purchased": "Purchase date",
+  "price": "Price paid",
+  "proof": "Photo or receipt reference"
+}

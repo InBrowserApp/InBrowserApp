@@ -1,0 +1,22 @@
+{
+  "rooms": "Räume oder Bereiche (optional)",
+  "hint": "Ein Name pro Zeile. Für eine wiederverwendbare Vorlage leer lassen.",
+  "example": "Beispiel laden",
+  "sample": "Wohnzimmer\nKüche\nGarage",
+  "clear": "Leeren",
+  "limit": "Gib bis zu 20 Räume mit höchstens 32 Zeichen pro Name ein.",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "preview": "Vorschauseite",
+  "print": "Drucken oder als PDF speichern",
+  "title": "Hausratliste",
+  "room": "Raum",
+  "date": "Inventurdatum",
+  "item": "Gegenstand und Beschreibung",
+  "quantity": "Anzahl",
+  "model": "Marke und Modell",
+  "serial": "Seriennummer",
+  "purchased": "Kaufdatum",
+  "price": "Kaufpreis",
+  "proof": "Foto- oder Beleg-Nr."
+}

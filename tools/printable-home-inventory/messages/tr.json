@@ -1,0 +1,22 @@
+{
+  "rooms": "Odalar veya alanlar (isteğe bağlı)",
+  "hint": "Her satıra bir ad yazın. Formu tekrar kullanmak için listeyi boş bırakın.",
+  "example": "Örneği dene",
+  "sample": "Oturma odası\nMutfak\nGaraj",
+  "clear": "Temizle",
+  "limit": "En fazla 20 oda girin. Her ad en fazla 32 karakter olabilir.",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "preview": "Önizlenecek sayfa",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Ev eşyası envanteri",
+  "room": "Oda",
+  "date": "Envanter tarihi",
+  "item": "Eşya ve açıklama",
+  "quantity": "Adet",
+  "model": "Marka ve model",
+  "serial": "Seri numarası",
+  "purchased": "Alış tarihi",
+  "price": "Ödenen tutar",
+  "proof": "Fotoğraf veya fiş kodu"
+}

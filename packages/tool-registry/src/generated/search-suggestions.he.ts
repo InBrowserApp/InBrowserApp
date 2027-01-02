@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "רשימת תכולת דירה להדפסה",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "לוח המאה להדפסה",
     slug: "printable-hundreds-chart",

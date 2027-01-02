@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "印刷用の家財リスト",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "100までの数字の表・印刷用プリント",
     slug: "printable-hundreds-chart",

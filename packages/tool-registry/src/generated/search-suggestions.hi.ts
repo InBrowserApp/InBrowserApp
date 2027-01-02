@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "घर के सामान की प्रिंट करने योग्य सूची",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "1 से 100 तक गिनती का प्रिंट करने योग्य चार्ट",
     slug: "printable-hundreds-chart",

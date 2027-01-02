@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir ev eşyası envanteri",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Yazdırılabilir yüzlük tablo",
     slug: "printable-hundreds-chart",

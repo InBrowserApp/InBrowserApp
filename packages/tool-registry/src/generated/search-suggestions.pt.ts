@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Inventário doméstico para imprimir",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Quadro numérico de 1 a 100 para imprimir",
     slug: "printable-hundreds-chart",

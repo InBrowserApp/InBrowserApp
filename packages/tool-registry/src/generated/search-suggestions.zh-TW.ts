@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "可列印的居家財物清單",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "可列印的百數表",
     slug: "printable-hundreds-chart",

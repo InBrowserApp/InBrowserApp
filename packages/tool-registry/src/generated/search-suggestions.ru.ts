@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Опись домашнего имущества для печати",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Таблица чисел от 1 до 100 для печати",
     slug: "printable-hundreds-chart",

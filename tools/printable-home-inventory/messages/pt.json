@@ -1,0 +1,22 @@
+{
+  "rooms": "Cômodos ou áreas (opcional)",
+  "hint": "Um nome por linha. Deixe a lista em branco para reutilizar a ficha.",
+  "example": "Testar exemplo",
+  "sample": "Sala de estar\nCozinha\nGaragem",
+  "clear": "Limpar",
+  "limit": "Informe até 20 cômodos com no máximo 32 caracteres por nome.",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "preview": "Página para visualizar",
+  "print": "Imprimir ou salvar como PDF",
+  "title": "Inventário doméstico",
+  "room": "Cômodo",
+  "date": "Data do inventário",
+  "item": "Item e descrição",
+  "quantity": "Qtd.",
+  "model": "Marca e modelo",
+  "serial": "Nº de série",
+  "purchased": "Data da compra",
+  "price": "Valor pago",
+  "proof": "Ref. da foto ou recibo"
+}

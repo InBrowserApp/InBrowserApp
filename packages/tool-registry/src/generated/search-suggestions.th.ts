@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "แบบพิมพ์รายการทรัพย์สินในบ้าน",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "ตารางร้อย 1–100 สำหรับพิมพ์",
     slug: "printable-hundreds-chart",

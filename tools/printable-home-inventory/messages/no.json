@@ -1,0 +1,22 @@
+{
+  "rooms": "Rom eller områder (valgfritt)",
+  "hint": "Ett navn per linje. La feltet stå tomt for å få en mal du kan bruke flere ganger.",
+  "example": "Prøv et eksempel",
+  "sample": "Stue\nKjøkken\nGarasje",
+  "clear": "Tøm",
+  "limit": "Oppgi opptil 20 rom med maks 32 tegn per navn.",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "preview": "Sidevisning",
+  "print": "Skriv ut eller lagre som PDF",
+  "title": "Innboliste",
+  "room": "Rom",
+  "date": "Registreringsdato",
+  "item": "Gjenstand og beskrivelse",
+  "quantity": "Antall",
+  "model": "Merke og modell",
+  "serial": "Serienummer",
+  "purchased": "Kjøpsdato",
+  "price": "Kjøpspris",
+  "proof": "Bilde- eller kvitteringsnr."
+}
