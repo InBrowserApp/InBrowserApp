@@ -1,0 +1,4 @@
+{
+  "name": "Phân tích lịch sử đơn hàng Amazon",
+  "description": "Xem số tiền đã đặt hàng trên Amazon theo năm và tháng. Mở tệp CSV ngay trong trình duyệt để so sánh tổng giá trị trước hoàn tiền, số đơn và giá trị đơn lớn nhất theo từng loại tiền."
+}

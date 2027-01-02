@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "amazon-order-history-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "de",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "en",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "es",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "he",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "id",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "it",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "no",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "th",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "amazon-order-history-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "android-app-bundle-viewer",
     language: "ar",
   },

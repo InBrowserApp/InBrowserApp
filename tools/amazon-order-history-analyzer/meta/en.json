@@ -1,0 +1,4 @@
+{
+  "name": "Amazon Order History Analyzer",
+  "description": "See how much you ordered on Amazon by year and month. Import a retail order CSV locally to compare gross spending, order counts and largest orders by currency."
+}

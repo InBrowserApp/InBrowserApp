@@ -1,0 +1,4 @@
+{
+  "name": "Amazon-Bestellverlauf auswerten",
+  "description": "Prüfe deine Amazon-Ausgaben nach Jahr und Monat. Vergleiche Bestellwert vor Erstattungen, Anzahl und größte Bestellung je Währung direkt im Browser mit deiner CSV-Datei."
+}

@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-core-inductor-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Amazon注文履歴分析ツール",
+    slug: "amazon-order-history-analyzer",
+  },
+  {
     category: "developer",
     name: "Android App Bundle ビューアー",
     slug: "android-app-bundle-viewer",

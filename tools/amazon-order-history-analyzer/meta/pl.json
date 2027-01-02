@@ -1,0 +1,4 @@
+{
+  "name": "Analiza historii zamówień Amazon",
+  "description": "Sprawdź wydatki na Amazonie według lat i miesięcy. Wczytaj lokalnie plik CSV i porównaj wartość zamówień przed zwrotami, liczbę zamówień i największe zamówienie w każdej walucie."
+}

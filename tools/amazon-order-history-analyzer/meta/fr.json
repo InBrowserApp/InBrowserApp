@@ -1,0 +1,4 @@
+{
+  "name": "Analyse de l’historique des commandes Amazon",
+  "description": "Consultez vos achats Amazon par année et par mois. Analysez le CSV dans votre navigateur pour comparer le montant brut, le nombre de commandes et la plus grosse commande par devise."
+}

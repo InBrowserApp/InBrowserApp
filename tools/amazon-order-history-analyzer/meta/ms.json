@@ -1,0 +1,4 @@
+{
+  "name": "Analisis Sejarah Pesanan Amazon",
+  "description": "Semak nilai pesanan Amazon mengikut tahun dan bulan. Buka CSV pesanan runcit pada peranti anda untuk membandingkan nilai kasar, bilangan pesanan dan pesanan terbesar bagi setiap mata wang."
+}
