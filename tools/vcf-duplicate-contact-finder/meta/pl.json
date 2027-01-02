@@ -1,0 +1,4 @@
+{
+  "name": "Wyszukiwanie duplikatów kontaktów w pliku VCF",
+  "description": "Znajdź kontakty z tym samym adresem e-mail lub numerem telefonu w pliku VCF. Porównaj wizytówki vCard, wybierz te do pominięcia i pobierz uporządkowaną kopię. Dane pozostają na urządzeniu."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Détecteur de contacts en double dans un fichier VCF",
+  "description": "Repérez les contacts qui partagent une adresse e-mail ou un numéro de téléphone. Comparez les fiches vCard, choisissez celles à exclure et téléchargez une copie du VCF sur votre appareil."
+}

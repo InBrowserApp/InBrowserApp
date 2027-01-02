@@ -1,0 +1,4 @@
+{
+  "name": "Localizador de contatos duplicados em arquivos VCF",
+  "description": "Encontre contatos com o mesmo e-mail ou telefone em um arquivo VCF. Compare os cartões vCard, escolha quais excluir e baixe uma cópia sem enviar dados ao servidor."
+}

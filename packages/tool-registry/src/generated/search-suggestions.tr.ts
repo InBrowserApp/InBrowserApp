@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "VCF dosyasında yinelenen kişileri bulma",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "VCF Dosyalarını Birleştir",
     slug: "vcf-merger",
   },

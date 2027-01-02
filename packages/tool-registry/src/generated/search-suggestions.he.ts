@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "איתור אנשי קשר כפולים בקובץ VCF",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "מיזוג קובצי VCF",
     slug: "vcf-merger",
   },

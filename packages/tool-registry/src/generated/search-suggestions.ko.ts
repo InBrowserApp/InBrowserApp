@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "VCF 중복 연락처 찾기",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "VCF 연락처 합치기",
     slug: "vcf-merger",
   },

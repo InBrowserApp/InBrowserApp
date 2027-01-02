@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "VCF Duplicate Contact Finder",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "VCF Merger",
     slug: "vcf-merger",
   },

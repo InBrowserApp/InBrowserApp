@@ -150514,6 +150514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vcf-duplicate-contact-finder",
+    language: "ar",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "de",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "en",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "es",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "fr",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "he",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "hi",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "id",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "it",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "ja",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "ko",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "ms",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "nl",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "no",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "pl",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "pt",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "ru",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "sv",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "th",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "tr",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "vi",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "zh-CN",
+  },
+  {
+    slug: "vcf-duplicate-contact-finder",
+    language: "zh-TW",
+  },
+  {
     slug: "vcf-merger",
     language: "ar",
   },

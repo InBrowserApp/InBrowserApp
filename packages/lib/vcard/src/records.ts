@@ -8,7 +8,7 @@ const quotedPrintable =
 
 export async function readRecords<T>(
   file: Blob,
-  project: (bytes: Blob, text: string, version: string) => T,
+  project: (bytes: Blob, text: string, version: string, raw: Uint8Array) => T,
   maxCards = Infinity
 ): Promise<T[]> {
   const bytes = new Uint8Array(await file.arrayBuffer())
@@ -59,7 +59,8 @@ export async function readRecords<T>(
         project(
           end === contentEnd ? new Blob([record, "\r\n"]) : record,
           source.slice(start, contentEnd),
-          version
+          version,
+          bytes.subarray(start, contentEnd)
         )
       )
       start = -1

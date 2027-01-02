@@ -220989,6 +220989,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "vcf-duplicate-contact-finder",
+    category: "document",
+    icon: "contact-round",
+    tags: [
+      "VCF duplicate contact finder",
+      "duplicate contacts",
+      "vCard",
+      "phone book",
+      "duplicate phone numbers",
+      "email address",
+      "remove duplicates",
+      "address book",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن جهات الاتصال المكررة في ملف VCF",
+        description:
+          "اعثر على جهات الاتصال التي تشترك في عنوان بريد إلكتروني أو رقم هاتف في ملف VCF. قارن بطاقات vCard على جهازك واختر ما تريد استبعاده ثم نزّل نسخة منقّحة.",
+      },
+      de: {
+        name: "Doppelte Kontakte in VCF-Dateien finden",
+        description:
+          "Finden Sie Kontakte mit gleicher E-Mail-Adresse oder Telefonnummer in einer VCF-Datei. Vergleichen Sie vCards, schließen Sie einzelne Karten aus und laden Sie die bereinigte Kopie herunter. Alles bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "VCF Duplicate Contact Finder",
+        description:
+          "Find contacts that share an email or phone number in a VCF file. Compare vCards, choose which to exclude and download a cleaned copy locally.",
+      },
+      es: {
+        name: "Buscador de contactos duplicados en archivos VCF",
+        description:
+          "Encuentra contactos con el mismo correo o teléfono en un archivo VCF. Compara las fichas vCard, elige cuáles excluir y descarga una copia sin subir tus datos.",
+      },
+      fr: {
+        name: "Détecteur de contacts en double dans un fichier VCF",
+        description:
+          "Repérez les contacts qui partagent une adresse e-mail ou un numéro de téléphone. Comparez les fiches vCard, choisissez celles à exclure et téléchargez une copie du VCF sur votre appareil.",
+      },
+      he: {
+        name: "איתור אנשי קשר כפולים בקובץ VCF",
+        description:
+          "אתרו בקובץ VCF אנשי קשר עם אותה כתובת אימייל או אותו מספר טלפון. השוו כרטיסי vCard במכשיר שלכם, בחרו אילו כרטיסים להשמיט והורידו עותק מעודכן.",
+      },
+      hi: {
+        name: "VCF फ़ाइल में डुप्लीकेट संपर्क खोजें",
+        description:
+          "VCF फ़ाइल में एक ही ईमेल पते या फ़ोन नंबर वाले संपर्क खोजें। अपने डिवाइस पर vCard की तुलना करें, हटाने वाले कार्ड चुनें और नई कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Pencari Kontak Duplikat dalam File VCF",
+        description:
+          "Temukan kontak dengan alamat email atau nomor telepon yang sama dalam file VCF. Bandingkan vCard di perangkat Anda, pilih kartu yang ingin dikecualikan, lalu unduh salinan baru.",
+      },
+      it: {
+        name: "Trova contatti duplicati nei file VCF",
+        description:
+          "Trova i contatti con la stessa email o lo stesso numero di telefono in un file VCF. Confronta le schede vCard, scegli quali escludere e scarica una copia senza inviare dati al server.",
+      },
+      ja: {
+        name: "VCFの重複連絡先チェッカー",
+        description:
+          "VCFファイル内でメールアドレスや電話番号が同じ連絡先を検索。端末上でvCardを比較し、除外するカードを選んで整理済みのコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "VCF 중복 연락처 찾기",
+        description:
+          "VCF 파일에서 이메일 주소나 전화번호가 같은 연락처를 찾으세요. 기기에서 vCard를 비교하고 제외할 카드를 선택한 뒤 정리된 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Kenalan Pendua dalam Fail VCF",
+        description:
+          "Cari kenalan yang mempunyai alamat e-mel atau nombor telefon yang sama dalam fail VCF. Bandingkan vCard pada peranti anda, pilih kad untuk dikecualikan dan muat turun salinan baharu.",
+      },
+      nl: {
+        name: "Dubbele contacten in een VCF-bestand vinden",
+        description:
+          "Vind contacten met hetzelfde e-mailadres of telefoonnummer in een VCF-bestand. Vergelijk vCards, kies welke je weglaat en download een opgeschoonde kopie. Alles blijft op je apparaat.",
+      },
+      no: {
+        name: "Finn dupliserte kontakter i en VCF-fil",
+        description:
+          "Finn kontakter med samme e-postadresse eller telefonnummer i en VCF-fil. Sammenlign vCard-kort, velg hvilke du vil utelate, og last ned en ryddet kopi. Alt skjer på enheten din.",
+      },
+      pl: {
+        name: "Wyszukiwanie duplikatów kontaktów w pliku VCF",
+        description:
+          "Znajdź kontakty z tym samym adresem e-mail lub numerem telefonu w pliku VCF. Porównaj wizytówki vCard, wybierz te do pominięcia i pobierz uporządkowaną kopię. Dane pozostają na urządzeniu.",
+      },
+      pt: {
+        name: "Localizador de contatos duplicados em arquivos VCF",
+        description:
+          "Encontre contatos com o mesmo e-mail ou telefone em um arquivo VCF. Compare os cartões vCard, escolha quais excluir e baixe uma cópia sem enviar dados ao servidor.",
+      },
+      ru: {
+        name: "Поиск дубликатов контактов в файле VCF",
+        description:
+          "Найдите контакты с одинаковым адресом электронной почты или номером телефона в файле VCF. Сравните карточки vCard, выберите, какие исключить, и скачайте очищенную копию. Данные остаются на устройстве.",
+      },
+      sv: {
+        name: "Hitta kontaktdubbletter i en VCF-fil",
+        description:
+          "Hitta kontakter med samma e-postadress eller telefonnummer i en VCF-fil. Jämför kontaktkort, välj vilka du vill utelämna och ladda ner en rensad kopia. Allt sker på din enhet.",
+      },
+      th: {
+        name: "เครื่องมือค้นหารายชื่อติดต่อซ้ำในไฟล์ VCF",
+        description:
+          "ค้นหารายชื่อติดต่อที่ใช้อีเมลหรือเบอร์โทรเดียวกันในไฟล์ VCF เปรียบเทียบ vCard เลือกรายการที่จะไม่รวม แล้วดาวน์โหลดสำเนาที่จัดระเบียบแล้วได้บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "VCF dosyasında yinelenen kişileri bulma",
+        description:
+          "VCF dosyasında aynı e-posta adresini veya telefon numarasını kullanan kişileri bulun. vCard kayıtlarını karşılaştırın, çıkarılacakları seçin ve kopyayı cihazınıza indirin.",
+      },
+      vi: {
+        name: "Tìm liên hệ trùng lặp trong tệp VCF",
+        description:
+          "Tìm các liên hệ có cùng email hoặc số điện thoại trong tệp VCF. So sánh các thẻ vCard, chọn thẻ cần loại và tải bản sao danh bạ đã lọc ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "VCF 重复联系人查找工具",
+        description:
+          "查找 VCF 通讯录中邮箱或电话号码相同的联系人。逐一比较 vCard 名片，选择要排除的记录，在本地下载整理后的副本。",
+      },
+      "zh-TW": {
+        name: "VCF 重複聯絡人查找工具",
+        description:
+          "找出 VCF 通訊錄中共用電子郵件地址或電話號碼的聯絡人。比對 vCard 名片，選擇要排除的紀錄，在裝置上下載整理後的副本。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "vcf-merger",
+      "vcf-splitter",
+      "vcard-csv-converter",
+      "vcf-birthdays-to-ics",
+    ],
+  },
+  {
     slug: "vcf-merger",
     category: "document",
     icon: "contact-round",
@@ -457349,6 +457488,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "vcf-merger",
       "vcard-csv-converter",
       "ics-merger",
+    ],
+  },
+  "vcf-duplicate-contact-finder": {
+    slug: "vcf-duplicate-contact-finder",
+    category: "document",
+    icon: "contact-round",
+    tags: [
+      "VCF duplicate contact finder",
+      "duplicate contacts",
+      "vCard",
+      "phone book",
+      "duplicate phone numbers",
+      "email address",
+      "remove duplicates",
+      "address book",
+    ],
+    locales: {
+      ar: {
+        name: "البحث عن جهات الاتصال المكررة في ملف VCF",
+        description:
+          "اعثر على جهات الاتصال التي تشترك في عنوان بريد إلكتروني أو رقم هاتف في ملف VCF. قارن بطاقات vCard على جهازك واختر ما تريد استبعاده ثم نزّل نسخة منقّحة.",
+      },
+      de: {
+        name: "Doppelte Kontakte in VCF-Dateien finden",
+        description:
+          "Finden Sie Kontakte mit gleicher E-Mail-Adresse oder Telefonnummer in einer VCF-Datei. Vergleichen Sie vCards, schließen Sie einzelne Karten aus und laden Sie die bereinigte Kopie herunter. Alles bleibt auf Ihrem Gerät.",
+      },
+      en: {
+        name: "VCF Duplicate Contact Finder",
+        description:
+          "Find contacts that share an email or phone number in a VCF file. Compare vCards, choose which to exclude and download a cleaned copy locally.",
+      },
+      es: {
+        name: "Buscador de contactos duplicados en archivos VCF",
+        description:
+          "Encuentra contactos con el mismo correo o teléfono en un archivo VCF. Compara las fichas vCard, elige cuáles excluir y descarga una copia sin subir tus datos.",
+      },
+      fr: {
+        name: "Détecteur de contacts en double dans un fichier VCF",
+        description:
+          "Repérez les contacts qui partagent une adresse e-mail ou un numéro de téléphone. Comparez les fiches vCard, choisissez celles à exclure et téléchargez une copie du VCF sur votre appareil.",
+      },
+      he: {
+        name: "איתור אנשי קשר כפולים בקובץ VCF",
+        description:
+          "אתרו בקובץ VCF אנשי קשר עם אותה כתובת אימייל או אותו מספר טלפון. השוו כרטיסי vCard במכשיר שלכם, בחרו אילו כרטיסים להשמיט והורידו עותק מעודכן.",
+      },
+      hi: {
+        name: "VCF फ़ाइल में डुप्लीकेट संपर्क खोजें",
+        description:
+          "VCF फ़ाइल में एक ही ईमेल पते या फ़ोन नंबर वाले संपर्क खोजें। अपने डिवाइस पर vCard की तुलना करें, हटाने वाले कार्ड चुनें और नई कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Pencari Kontak Duplikat dalam File VCF",
+        description:
+          "Temukan kontak dengan alamat email atau nomor telepon yang sama dalam file VCF. Bandingkan vCard di perangkat Anda, pilih kartu yang ingin dikecualikan, lalu unduh salinan baru.",
+      },
+      it: {
+        name: "Trova contatti duplicati nei file VCF",
+        description:
+          "Trova i contatti con la stessa email o lo stesso numero di telefono in un file VCF. Confronta le schede vCard, scegli quali escludere e scarica una copia senza inviare dati al server.",
+      },
+      ja: {
+        name: "VCFの重複連絡先チェッカー",
+        description:
+          "VCFファイル内でメールアドレスや電話番号が同じ連絡先を検索。端末上でvCardを比較し、除外するカードを選んで整理済みのコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "VCF 중복 연락처 찾기",
+        description:
+          "VCF 파일에서 이메일 주소나 전화번호가 같은 연락처를 찾으세요. 기기에서 vCard를 비교하고 제외할 카드를 선택한 뒤 정리된 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pencari Kenalan Pendua dalam Fail VCF",
+        description:
+          "Cari kenalan yang mempunyai alamat e-mel atau nombor telefon yang sama dalam fail VCF. Bandingkan vCard pada peranti anda, pilih kad untuk dikecualikan dan muat turun salinan baharu.",
+      },
+      nl: {
+        name: "Dubbele contacten in een VCF-bestand vinden",
+        description:
+          "Vind contacten met hetzelfde e-mailadres of telefoonnummer in een VCF-bestand. Vergelijk vCards, kies welke je weglaat en download een opgeschoonde kopie. Alles blijft op je apparaat.",
+      },
+      no: {
+        name: "Finn dupliserte kontakter i en VCF-fil",
+        description:
+          "Finn kontakter med samme e-postadresse eller telefonnummer i en VCF-fil. Sammenlign vCard-kort, velg hvilke du vil utelate, og last ned en ryddet kopi. Alt skjer på enheten din.",
+      },
+      pl: {
+        name: "Wyszukiwanie duplikatów kontaktów w pliku VCF",
+        description:
+          "Znajdź kontakty z tym samym adresem e-mail lub numerem telefonu w pliku VCF. Porównaj wizytówki vCard, wybierz te do pominięcia i pobierz uporządkowaną kopię. Dane pozostają na urządzeniu.",
+      },
+      pt: {
+        name: "Localizador de contatos duplicados em arquivos VCF",
+        description:
+          "Encontre contatos com o mesmo e-mail ou telefone em um arquivo VCF. Compare os cartões vCard, escolha quais excluir e baixe uma cópia sem enviar dados ao servidor.",
+      },
+      ru: {
+        name: "Поиск дубликатов контактов в файле VCF",
+        description:
+          "Найдите контакты с одинаковым адресом электронной почты или номером телефона в файле VCF. Сравните карточки vCard, выберите, какие исключить, и скачайте очищенную копию. Данные остаются на устройстве.",
+      },
+      sv: {
+        name: "Hitta kontaktdubbletter i en VCF-fil",
+        description:
+          "Hitta kontakter med samma e-postadress eller telefonnummer i en VCF-fil. Jämför kontaktkort, välj vilka du vill utelämna och ladda ner en rensad kopia. Allt sker på din enhet.",
+      },
+      th: {
+        name: "เครื่องมือค้นหารายชื่อติดต่อซ้ำในไฟล์ VCF",
+        description:
+          "ค้นหารายชื่อติดต่อที่ใช้อีเมลหรือเบอร์โทรเดียวกันในไฟล์ VCF เปรียบเทียบ vCard เลือกรายการที่จะไม่รวม แล้วดาวน์โหลดสำเนาที่จัดระเบียบแล้วได้บนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "VCF dosyasında yinelenen kişileri bulma",
+        description:
+          "VCF dosyasında aynı e-posta adresini veya telefon numarasını kullanan kişileri bulun. vCard kayıtlarını karşılaştırın, çıkarılacakları seçin ve kopyayı cihazınıza indirin.",
+      },
+      vi: {
+        name: "Tìm liên hệ trùng lặp trong tệp VCF",
+        description:
+          "Tìm các liên hệ có cùng email hoặc số điện thoại trong tệp VCF. So sánh các thẻ vCard, chọn thẻ cần loại và tải bản sao danh bạ đã lọc ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "VCF 重复联系人查找工具",
+        description:
+          "查找 VCF 通讯录中邮箱或电话号码相同的联系人。逐一比较 vCard 名片，选择要排除的记录，在本地下载整理后的副本。",
+      },
+      "zh-TW": {
+        name: "VCF 重複聯絡人查找工具",
+        description:
+          "找出 VCF 通訊錄中共用電子郵件地址或電話號碼的聯絡人。比對 vCard 名片，選擇要排除的紀錄，在裝置上下載整理後的副本。",
+      },
+    },
+    relatedGroups: ["vcard-contacts"],
+    relatedTools: [
+      "vcf-merger",
+      "vcf-splitter",
+      "vcard-csv-converter",
+      "vcf-birthdays-to-ics",
     ],
   },
   "vcf-merger": {

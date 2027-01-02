@@ -1,0 +1,4 @@
+{
+  "name": "VCF Duplicate Contact Finder",
+  "description": "Find contacts that share an email or phone number in a VCF file. Compare vCards, choose which to exclude and download a cleaned copy locally."
+}

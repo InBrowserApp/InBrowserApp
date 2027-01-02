@@ -1,0 +1,4 @@
+{
+  "name": "Finn dupliserte kontakter i en VCF-fil",
+  "description": "Finn kontakter med samme e-postadresse eller telefonnummer i en VCF-fil. Sammenlign vCard-kort, velg hvilke du vil utelate, og last ned en ryddet kopi. Alt skjer på enheten din."
+}
