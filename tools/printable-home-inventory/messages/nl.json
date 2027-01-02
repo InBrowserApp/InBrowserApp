@@ -1,0 +1,22 @@
+{
+  "rooms": "Kamers of ruimtes (optioneel)",
+  "hint": "Eén naam per regel. Laat leeg voor een herbruikbaar formulier.",
+  "example": "Voorbeeld laden",
+  "sample": "Woonkamer\nKeuken\nGarage",
+  "clear": "Wissen",
+  "limit": "Vul maximaal 20 ruimtes in met hoogstens 32 tekens per naam.",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "preview": "Paginavoorbeeld",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Inboedellijst",
+  "room": "Ruimte",
+  "date": "Inventarisatiedatum",
+  "item": "Voorwerp en omschrijving",
+  "quantity": "Aantal",
+  "model": "Merk en model",
+  "serial": "Serienummer",
+  "purchased": "Aankoopdatum",
+  "price": "Aankoopprijs",
+  "proof": "Foto- of bonnummer"
+}

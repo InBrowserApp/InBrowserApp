@@ -1,0 +1,22 @@
+{
+  "rooms": "Phòng hoặc khu vực (tùy chọn)",
+  "hint": "Mỗi dòng một tên. Để trống để tạo mẫu trắng có thể dùng lại.",
+  "example": "Xem ví dụ",
+  "sample": "Phòng khách\nPhòng bếp\nNhà để xe",
+  "clear": "Xóa",
+  "limit": "Nhập tối đa 20 phòng, mỗi tên không quá 32 ký tự.",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "preview": "Trang xem trước",
+  "print": "In hoặc lưu PDF",
+  "title": "Bảng kiểm kê tài sản trong nhà",
+  "room": "Phòng",
+  "date": "Ngày kiểm kê",
+  "item": "Vật dụng và mô tả",
+  "quantity": "SL",
+  "model": "Hãng và mẫu mã",
+  "serial": "Số sê-ri",
+  "purchased": "Ngày mua",
+  "price": "Giá đã trả",
+  "proof": "Mã ảnh hoặc biên lai"
+}

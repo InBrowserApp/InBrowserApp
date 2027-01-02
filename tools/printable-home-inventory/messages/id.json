@@ -1,0 +1,22 @@
+{
+  "rooms": "Ruangan atau area (opsional)",
+  "hint": "Satu nama per baris. Kosongkan untuk membuat formulir yang bisa dipakai berulang kali.",
+  "example": "Coba contoh",
+  "sample": "Ruang tamu\nDapur\nGarasi",
+  "clear": "Bersihkan",
+  "limit": "Masukkan hingga 20 ruangan dengan maksimal 32 karakter per nama.",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "preview": "Pratinjau halaman",
+  "print": "Cetak atau simpan sebagai PDF",
+  "title": "Inventaris rumah",
+  "room": "Ruangan",
+  "date": "Tanggal pendataan",
+  "item": "Barang dan deskripsi",
+  "quantity": "Jumlah",
+  "model": "Merek dan model",
+  "serial": "Nomor seri",
+  "purchased": "Tanggal beli",
+  "price": "Harga beli",
+  "proof": "Kode foto atau struk"
+}

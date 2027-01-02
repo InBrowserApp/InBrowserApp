@@ -1,0 +1,22 @@
+{
+  "rooms": "Habitaciones o zonas (opcional)",
+  "hint": "Un nombre por línea. Deja la lista en blanco para reutilizar la ficha.",
+  "example": "Probar ejemplo",
+  "sample": "Salón\nCocina\nGaraje",
+  "clear": "Borrar",
+  "limit": "Introduce hasta 20 habitaciones con un máximo de 32 caracteres por nombre.",
+  "paper": "Tamaño del papel",
+  "letter": "Carta",
+  "preview": "Página de vista previa",
+  "print": "Imprimir o guardar como PDF",
+  "title": "Inventario del hogar",
+  "room": "Habitación",
+  "date": "Fecha del inventario",
+  "item": "Objeto y descripción",
+  "quantity": "Cant.",
+  "model": "Marca y modelo",
+  "serial": "N.º de serie",
+  "purchased": "Fecha de compra",
+  "price": "Precio pagado",
+  "proof": "Ref. de foto o recibo"
+}

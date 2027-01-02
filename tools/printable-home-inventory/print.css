@@ -1,0 +1,125 @@
+.inventory-print {
+  display: none;
+}
+.inventory-sheet {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.inventory-sheet h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+}
+.inventory-info {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2em;
+  margin-block: 1em;
+}
+.inventory-info > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75em;
+}
+.inventory-info :is(bdi, span) {
+  flex: 1;
+  min-width: 0;
+  min-height: 1.5em;
+  border-bottom: 1px solid currentColor;
+}
+.inventory-sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.25;
+}
+.inventory-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.inventory-sheet th {
+  background: var(--muted);
+  font-weight: 600;
+  padding: 0.5em 0.25em;
+  hyphens: auto;
+}
+.inventory-sheet th:nth-child(1) {
+  width: 21%;
+}
+.inventory-sheet th:nth-child(2) {
+  width: 7%;
+}
+.inventory-sheet th:nth-child(3) {
+  width: 17%;
+}
+.inventory-sheet th:nth-child(4) {
+  width: 17%;
+}
+.inventory-sheet th:nth-child(5) {
+  width: 12%;
+}
+.inventory-sheet th:nth-child(6) {
+  width: 11%;
+}
+.inventory-sheet td {
+  height: 3.4em;
+}
+@media screen {
+  .inventory-sheet {
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(13px, 1.3vw, 15px);
+  }
+  .inventory-scroll {
+    overflow-x: auto;
+  }
+  .inventory-scroll table {
+    min-width: 780px;
+  }
+  @media (max-width: 620px) {
+    .inventory-info {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.75em;
+    }
+  }
+}
+@media print {
+  @page inventory-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page inventory-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .inventory-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .inventory-print) > :not(.inventory-print) {
+    display: none !important;
+  }
+  .inventory-print {
+    display: block;
+    page: inventory-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+  }
+  .inventory-print[data-size="Letter"] {
+    page: inventory-letter;
+  }
+  .inventory-sheet + .inventory-sheet {
+    break-before: page;
+  }
+  .inventory-sheet th {
+    font-size: 9pt;
+    height: 13mm;
+  }
+  .inventory-sheet td {
+    height: 13.5mm;
+  }
+}

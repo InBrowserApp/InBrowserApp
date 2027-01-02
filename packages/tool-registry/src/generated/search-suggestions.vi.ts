@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Mẫu kiểm kê tài sản trong nhà",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Bảng các số từ 1 đến 100 để in",
     slug: "printable-hundreds-chart",

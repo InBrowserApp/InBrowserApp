@@ -1620,6 +1620,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-fraction-circles/page"),
   "printable-fraction-strips": () =>
     import("@tool/printable-fraction-strips/page"),
+  "printable-home-inventory": () =>
+    import("@tool/printable-home-inventory/page"),
   "printable-hundreds-chart": () =>
     import("@tool/printable-hundreds-chart/page"),
   "printable-medication-tracker": () =>

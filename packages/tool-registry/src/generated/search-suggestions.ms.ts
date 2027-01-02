@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "Senarai Inventori Rumah untuk Dicetak",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "Carta Seratus untuk Dicetak",
     slug: "printable-hundreds-chart",

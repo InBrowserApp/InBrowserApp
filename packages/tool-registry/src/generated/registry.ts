@@ -165877,6 +165877,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-home-inventory",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "house",
+    tags: [
+      "printable home inventory",
+      "household inventory list",
+      "personal property checklist",
+      "home contents insurance",
+      "room by room",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قائمة جرد محتويات المنزل للطباعة",
+        description:
+          "أنشئ ورقة جرد لكل غرفة وسجّل الأرقام التسلسلية وأسعار الشراء ومراجع الصور أو الإيصالات. اطبعها أو احفظها بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Hausratliste zum Ausdrucken",
+        description:
+          "Erstelle pro Raum eine Hausratliste mit Platz für Seriennummern, Kaufpreise und Verweise auf Fotos oder Belege. Drucke sie in A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Home Inventory List",
+        description:
+          "Make a home inventory worksheet for each room. Print or save an A4 or US Letter PDF with space for serial numbers, purchase prices, photo or receipt references.",
+      },
+      es: {
+        name: "Inventario del hogar para imprimir",
+        description:
+          "Crea una ficha de inventario por habitación. Imprime o guarda un PDF en A4 o Carta con espacio para números de serie, precios de compra y referencias de fotos o recibos.",
+      },
+      fr: {
+        name: "Inventaire des biens du logement à imprimer",
+        description:
+          "Créez une fiche d’inventaire par pièce. Imprimez ou enregistrez un PDF au format A4 ou US Letter avec des colonnes pour les numéros de série, les prix d’achat et les références des photos ou factures.",
+      },
+      he: {
+        name: "רשימת תכולת דירה להדפסה",
+        description:
+          "הכינו דף תכולה לכל חדר עם מקום למספרים סידוריים, למחירי קנייה ולהפניות לתמונות או לקבלות. הדפיסו או שמרו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "घर के सामान की प्रिंट करने योग्य सूची",
+        description:
+          "हर कमरे के सामान की अलग सूची बनाएँ। सीरियल नंबर, खरीद की कीमत और फ़ोटो या रसीद का संदर्भ दर्ज करने के लिए A4 या US Letter में प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Daftar Inventaris Rumah Siap Cetak",
+        description:
+          "Buat lembar inventaris untuk setiap ruangan. Cetak atau simpan PDF ukuran A4 atau US Letter dengan kolom nomor seri, harga beli, dan referensi foto atau struk.",
+      },
+      it: {
+        name: "Inventario dei beni di casa da stampare",
+        description:
+          "Crea una scheda per ogni stanza. Stampa o salva un PDF in formato A4 o US Letter con spazio per numeri di serie, prezzi di acquisto e riferimenti a foto o ricevute.",
+      },
+      ja: {
+        name: "印刷用の家財リスト",
+        description:
+          "部屋ごとに家財の一覧表を作成し、A4 または米国レターサイズで印刷・PDF 保存できます。製造番号、購入金額、写真や領収書の整理番号を手書きできます。",
+      },
+      ko: {
+        name: "인쇄용 가재도구 목록",
+        description:
+          "방마다 가재도구 목록을 만들어 A4 또는 미국 레터 크기로 인쇄하거나 PDF로 저장하세요. 일련번호, 구입 가격, 사진이나 영수증의 참조 번호를 적을 수 있습니다.",
+      },
+      ms: {
+        name: "Senarai Inventori Rumah untuk Dicetak",
+        description:
+          "Sediakan helaian inventori bagi setiap bilik. Cetak atau simpan PDF bersaiz A4 atau US Letter dengan ruang untuk nombor siri, harga belian dan rujukan foto atau resit.",
+      },
+      nl: {
+        name: "Inboedellijst om af te drukken",
+        description:
+          "Maak per kamer een inboedellijst met ruimte voor serienummers, aankoopprijzen en verwijzingen naar foto’s of bonnen. Print op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Innboliste til utskrift",
+        description:
+          "Lag en innboliste for hvert rom med plass til serienumre, kjøpspriser og henvisninger til bilder eller kvitteringer. Skriv ut eller lagre som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Spis majątku domowego do druku",
+        description:
+          "Przygotuj spis wyposażenia każdego pomieszczenia z miejscem na numery seryjne, ceny zakupu i oznaczenia zdjęć lub paragonów. Wydrukuj lub zapisz jako PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Inventário doméstico para imprimir",
+        description:
+          "Crie uma ficha de inventário por cômodo. Imprima ou salve um PDF em A4 ou Carta com espaço para números de série, preços de compra e referências de fotos ou comprovantes.",
+      },
+      ru: {
+        name: "Опись домашнего имущества для печати",
+        description:
+          "Составьте опись по комнатам с графами для серийных номеров, цен покупки и кодов фотографий или чеков. Распечатайте или сохраните в PDF в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Inventarielista för hemmet",
+        description:
+          "Gör en utskrivbar lista över lösöret i varje rum med plats för serienummer, inköpspriser och hänvisningar till foton eller kvitton. Skriv ut eller spara som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบพิมพ์รายการทรัพย์สินในบ้าน",
+        description:
+          "ทำแบบฟอร์มสำรวจทรัพย์สินแยกตามห้อง พิมพ์หรือบันทึกเป็น PDF ขนาด A4 หรือ US Letter มีช่องจดหมายเลขเครื่อง ราคาที่ซื้อ และรหัสอ้างอิงรูปถ่ายหรือใบเสร็จ",
+      },
+      tr: {
+        name: "Yazdırılabilir ev eşyası envanteri",
+        description:
+          "Her oda için ayrı bir eşya listesi oluşturun. Seri numaraları, alış fiyatları ve fotoğraf veya fiş referansları için alan içeren A4 ya da US Letter boyutunda PDF’yi yazdırın veya kaydedin.",
+      },
+      vi: {
+        name: "Mẫu kiểm kê tài sản trong nhà",
+        description:
+          "Tạo bảng kiểm kê tài sản theo từng phòng. In hoặc lưu PDF khổ A4 hoặc US Letter với các ô ghi số sê-ri, giá mua và mã tham chiếu ảnh hoặc biên lai.",
+      },
+      "zh-CN": {
+        name: "可打印的家庭财产清单",
+        description:
+          "按房间制作家庭财产清单，以 A4 或美式信纸尺寸打印或保存为 PDF。表格留有填写序列号、购买价格、照片或收据编号的位置。",
+      },
+      "zh-TW": {
+        name: "可列印的居家財物清單",
+        description:
+          "依房間製作居家財物盤點表，可用 A4 或美規 Letter 紙張列印或存成 PDF，並預留欄位填寫序號、購入價格、照片或收據編號。",
+      },
+    },
+    relatedTools: [
+      "printable-checklist-maker",
+      "photo-contact-sheet-generator",
+      "printable-vehicle-maintenance-log",
+    ],
+  },
+  {
     slug: "printable-hundreds-chart",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -403755,6 +403891,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fraction-calculator",
       "number-line-generator",
       "math-worksheet-generator",
+    ],
+  },
+  "printable-home-inventory": {
+    slug: "printable-home-inventory",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "house",
+    tags: [
+      "printable home inventory",
+      "household inventory list",
+      "personal property checklist",
+      "home contents insurance",
+      "room by room",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قائمة جرد محتويات المنزل للطباعة",
+        description:
+          "أنشئ ورقة جرد لكل غرفة وسجّل الأرقام التسلسلية وأسعار الشراء ومراجع الصور أو الإيصالات. اطبعها أو احفظها بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Hausratliste zum Ausdrucken",
+        description:
+          "Erstelle pro Raum eine Hausratliste mit Platz für Seriennummern, Kaufpreise und Verweise auf Fotos oder Belege. Drucke sie in A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Home Inventory List",
+        description:
+          "Make a home inventory worksheet for each room. Print or save an A4 or US Letter PDF with space for serial numbers, purchase prices, photo or receipt references.",
+      },
+      es: {
+        name: "Inventario del hogar para imprimir",
+        description:
+          "Crea una ficha de inventario por habitación. Imprime o guarda un PDF en A4 o Carta con espacio para números de serie, precios de compra y referencias de fotos o recibos.",
+      },
+      fr: {
+        name: "Inventaire des biens du logement à imprimer",
+        description:
+          "Créez une fiche d’inventaire par pièce. Imprimez ou enregistrez un PDF au format A4 ou US Letter avec des colonnes pour les numéros de série, les prix d’achat et les références des photos ou factures.",
+      },
+      he: {
+        name: "רשימת תכולת דירה להדפסה",
+        description:
+          "הכינו דף תכולה לכל חדר עם מקום למספרים סידוריים, למחירי קנייה ולהפניות לתמונות או לקבלות. הדפיסו או שמרו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "घर के सामान की प्रिंट करने योग्य सूची",
+        description:
+          "हर कमरे के सामान की अलग सूची बनाएँ। सीरियल नंबर, खरीद की कीमत और फ़ोटो या रसीद का संदर्भ दर्ज करने के लिए A4 या US Letter में प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Daftar Inventaris Rumah Siap Cetak",
+        description:
+          "Buat lembar inventaris untuk setiap ruangan. Cetak atau simpan PDF ukuran A4 atau US Letter dengan kolom nomor seri, harga beli, dan referensi foto atau struk.",
+      },
+      it: {
+        name: "Inventario dei beni di casa da stampare",
+        description:
+          "Crea una scheda per ogni stanza. Stampa o salva un PDF in formato A4 o US Letter con spazio per numeri di serie, prezzi di acquisto e riferimenti a foto o ricevute.",
+      },
+      ja: {
+        name: "印刷用の家財リスト",
+        description:
+          "部屋ごとに家財の一覧表を作成し、A4 または米国レターサイズで印刷・PDF 保存できます。製造番号、購入金額、写真や領収書の整理番号を手書きできます。",
+      },
+      ko: {
+        name: "인쇄용 가재도구 목록",
+        description:
+          "방마다 가재도구 목록을 만들어 A4 또는 미국 레터 크기로 인쇄하거나 PDF로 저장하세요. 일련번호, 구입 가격, 사진이나 영수증의 참조 번호를 적을 수 있습니다.",
+      },
+      ms: {
+        name: "Senarai Inventori Rumah untuk Dicetak",
+        description:
+          "Sediakan helaian inventori bagi setiap bilik. Cetak atau simpan PDF bersaiz A4 atau US Letter dengan ruang untuk nombor siri, harga belian dan rujukan foto atau resit.",
+      },
+      nl: {
+        name: "Inboedellijst om af te drukken",
+        description:
+          "Maak per kamer een inboedellijst met ruimte voor serienummers, aankoopprijzen en verwijzingen naar foto’s of bonnen. Print op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Innboliste til utskrift",
+        description:
+          "Lag en innboliste for hvert rom med plass til serienumre, kjøpspriser og henvisninger til bilder eller kvitteringer. Skriv ut eller lagre som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Spis majątku domowego do druku",
+        description:
+          "Przygotuj spis wyposażenia każdego pomieszczenia z miejscem na numery seryjne, ceny zakupu i oznaczenia zdjęć lub paragonów. Wydrukuj lub zapisz jako PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Inventário doméstico para imprimir",
+        description:
+          "Crie uma ficha de inventário por cômodo. Imprima ou salve um PDF em A4 ou Carta com espaço para números de série, preços de compra e referências de fotos ou comprovantes.",
+      },
+      ru: {
+        name: "Опись домашнего имущества для печати",
+        description:
+          "Составьте опись по комнатам с графами для серийных номеров, цен покупки и кодов фотографий или чеков. Распечатайте или сохраните в PDF в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Inventarielista för hemmet",
+        description:
+          "Gör en utskrivbar lista över lösöret i varje rum med plats för serienummer, inköpspriser och hänvisningar till foton eller kvitton. Skriv ut eller spara som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบพิมพ์รายการทรัพย์สินในบ้าน",
+        description:
+          "ทำแบบฟอร์มสำรวจทรัพย์สินแยกตามห้อง พิมพ์หรือบันทึกเป็น PDF ขนาด A4 หรือ US Letter มีช่องจดหมายเลขเครื่อง ราคาที่ซื้อ และรหัสอ้างอิงรูปถ่ายหรือใบเสร็จ",
+      },
+      tr: {
+        name: "Yazdırılabilir ev eşyası envanteri",
+        description:
+          "Her oda için ayrı bir eşya listesi oluşturun. Seri numaraları, alış fiyatları ve fotoğraf veya fiş referansları için alan içeren A4 ya da US Letter boyutunda PDF’yi yazdırın veya kaydedin.",
+      },
+      vi: {
+        name: "Mẫu kiểm kê tài sản trong nhà",
+        description:
+          "Tạo bảng kiểm kê tài sản theo từng phòng. In hoặc lưu PDF khổ A4 hoặc US Letter với các ô ghi số sê-ri, giá mua và mã tham chiếu ảnh hoặc biên lai.",
+      },
+      "zh-CN": {
+        name: "可打印的家庭财产清单",
+        description:
+          "按房间制作家庭财产清单，以 A4 或美式信纸尺寸打印或保存为 PDF。表格留有填写序列号、购买价格、照片或收据编号的位置。",
+      },
+      "zh-TW": {
+        name: "可列印的居家財物清單",
+        description:
+          "依房間製作居家財物盤點表，可用 A4 或美規 Letter 紙張列印或存成 PDF，並預留欄位填寫序號、購入價格、照片或收據編號。",
+      },
+    },
+    relatedTools: [
+      "printable-checklist-maker",
+      "photo-contact-sheet-generator",
+      "printable-vehicle-maintenance-log",
     ],
   },
   "printable-hundreds-chart": {

@@ -1,0 +1,22 @@
+{
+  "rooms": "Bilik atau ruang (pilihan)",
+  "hint": "Satu nama setiap baris. Biarkan kosong untuk borang yang boleh digunakan semula.",
+  "example": "Cuba contoh",
+  "sample": "Ruang tamu\nDapur\nGaraj",
+  "clear": "Kosongkan",
+  "limit": "Masukkan sehingga 20 bilik dengan maksimum 32 aksara bagi setiap nama.",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "preview": "Pratonton halaman",
+  "print": "Cetak atau simpan sebagai PDF",
+  "title": "Inventori rumah",
+  "room": "Bilik",
+  "date": "Tarikh inventori",
+  "item": "Barang dan keterangan",
+  "quantity": "Bil.",
+  "model": "Jenama dan model",
+  "serial": "Nombor siri",
+  "purchased": "Tarikh beli",
+  "price": "Harga belian",
+  "proof": "Rujukan foto atau resit"
+}

@@ -6148,6 +6148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "document",
+    name: "可打印的家庭财产清单",
+    slug: "printable-home-inventory",
+  },
+  {
     category: "math",
     name: "可打印的百数表",
     slug: "printable-hundreds-chart",

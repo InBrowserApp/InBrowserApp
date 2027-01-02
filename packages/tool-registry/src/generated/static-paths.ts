@@ -113070,6 +113070,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-home-inventory",
+    language: "ar",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "de",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "en",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "es",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "fr",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "he",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "hi",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "id",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "it",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "ja",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "ko",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "ms",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "nl",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "no",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "pl",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "pt",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "ru",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "sv",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "th",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "tr",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "vi",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-home-inventory",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-hundreds-chart",
     language: "ar",
   },

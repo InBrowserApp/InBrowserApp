@@ -1236,6 +1236,7 @@
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-circles": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
+    "@tool/printable-home-inventory": "workspace:*",
     "@tool/printable-hundreds-chart": "workspace:*",
     "@tool/printable-medication-tracker": "workspace:*",
     "@tool/printable-mileage-log": "workspace:*",
