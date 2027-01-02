@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Simulateur de regroupement de crédits",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de remboursement : boule de neige ou avalanche",
     slug: "debt-payoff-calculator",
   },

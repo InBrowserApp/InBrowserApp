@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de reunificación de deudas",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de deudas: bola de nieve o avalancha",
     slug: "debt-payoff-calculator",
   },

@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Samla lån – kalkylator för samlingslån",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Betala skulder: snöboll eller lavin",
     slug: "debt-payoff-calculator",
   },

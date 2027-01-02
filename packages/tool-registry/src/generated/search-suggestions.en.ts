@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Debt Consolidation Calculator",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Debt Snowball vs. Avalanche Calculator",
     slug: "debt-payoff-calculator",
   },

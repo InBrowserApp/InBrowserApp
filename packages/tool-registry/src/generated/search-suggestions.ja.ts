@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "おまとめローン返済シミュレーション",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "借金返済スノーボール・アバランチ比較",
     slug: "debt-payoff-calculator",
   },

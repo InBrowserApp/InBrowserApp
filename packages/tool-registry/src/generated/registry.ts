@@ -54186,6 +54186,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["display-tests"],
   },
   {
+    slug: "debt-consolidation-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "debt consolidation calculator",
+      "consolidation loan",
+      "combine debts",
+      "credit card consolidation",
+      "monthly payment",
+      "debt payoff",
+      "interest savings",
+      "origination fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توحيد الديون",
+        description:
+          "قارن سداد ديونك الحالية بجمعها في قرض واحد. اطّلع على القسط الشهري الأول ومدة السداد والفائدة وإجمالي التوفير أو التكلفة الإضافية بعد الرسوم.",
+      },
+      de: {
+        name: "Kredite zusammenlegen",
+        description:
+          "Vergleiche deine laufenden Schulden mit einem Umschuldungskredit. Sieh die erste Monatsrate, Laufzeit, Zinsen und die Ersparnis oder Mehrkosten einschließlich Gebühren.",
+      },
+      en: {
+        name: "Debt Consolidation Calculator",
+        description:
+          "Compare your current debts with one consolidation loan. See the first monthly payment, payoff time, interest and total savings or extra cost after fees.",
+      },
+      es: {
+        name: "Calculadora de reunificación de deudas",
+        description:
+          "Compara tus deudas actuales con un préstamo de reunificación. Consulta la primera cuota, el plazo de pago, los intereses y el ahorro o coste adicional tras las comisiones.",
+      },
+      fr: {
+        name: "Simulateur de regroupement de crédits",
+        description:
+          "Comparez vos dettes actuelles avec un prêt unique. Consultez la première mensualité, la durée de remboursement, les intérêts et les économies ou le surcoût après frais.",
+      },
+      he: {
+        name: "מחשבון איחוד הלוואות",
+        description:
+          "השוו בין החובות הקיימים להלוואה אחת לאיחוד חובות. בדקו את ההחזר החודשי הראשון, תקופת ההחזר, הריבית והחיסכון או העלות הנוספת לאחר עמלות.",
+      },
+      hi: {
+        name: "डेट कंसोलिडेशन कैलकुलेटर",
+        description:
+          "मौजूदा कर्ज़ों को अलग-अलग चुकाने और एक ही लोन में मिलाने की तुलना करें। पहली मासिक किस्त, कर्ज़ चुकाने का समय, ब्याज और फ़ीस के बाद कुल बचत या अतिरिक्त खर्च देखें।",
+      },
+      id: {
+        name: "Kalkulator Konsolidasi Utang",
+        description:
+          "Bandingkan utang saat ini dengan satu pinjaman konsolidasi. Lihat cicilan bulan pertama, waktu pelunasan, bunga, dan total penghematan atau biaya tambahan setelah memperhitungkan biaya awal.",
+      },
+      it: {
+        name: "Calcolatore per il consolidamento debiti",
+        description:
+          "Confronta i debiti attuali con un unico prestito di consolidamento. Verifica la prima rata, la durata, gli interessi e il risparmio o il costo extra incluse le spese.",
+      },
+      ja: {
+        name: "おまとめローン返済シミュレーション",
+        description:
+          "現在の借入を別々に返済する場合と、ローンを一本化する場合を比較。初月の返済額、完済までの期間、利息総額、諸費用を含めた支払総額の差がわかります。",
+      },
+      ko: {
+        name: "채무통합 대출 계산기",
+        description:
+          "현재 빚을 각각 갚는 경우와 대출 하나로 통합하는 경우를 비교하세요. 첫 달 상환액, 완납 기간, 총이자와 수수료를 포함한 절감액 또는 추가 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penyatuan Hutang",
+        description:
+          "Bandingkan hutang semasa dengan satu pinjaman penyatuan hutang. Semak ansuran bulan pertama, tempoh bayaran balik, faedah dan jumlah penjimatan atau kos tambahan selepas mengambil kira fi.",
+      },
+      nl: {
+        name: "Leningen samenvoegen en je besparing berekenen",
+        description:
+          "Vergelijk je huidige schulden met één nieuwe lening. Bekijk het eerste maandbedrag, de looptijd, de rente en je totale besparing of meerkosten inclusief afsluitkosten.",
+      },
+      no: {
+        name: "Kalkulator for å samle lån",
+        description:
+          "Sammenlign dagens gjeld med ett refinansieringslån. Se første månedsbeløp, nedbetalingstid, renter og hvor mye du sparer eller betaler ekstra når gebyrene er med.",
+      },
+      pl: {
+        name: "Kalkulator kredytu konsolidacyjnego",
+        description:
+          "Porównaj obecne zobowiązania z jednym kredytem konsolidacyjnym. Sprawdź pierwszą ratę, czas spłaty, odsetki i łączne oszczędności lub dodatkowy koszt po uwzględnieniu opłat.",
+      },
+      pt: {
+        name: "Simulador de consolidação de dívidas",
+        description:
+          "Compare suas dívidas atuais com um único empréstimo. Confira a primeira parcela, o prazo, os juros e a economia ou o custo extra após as tarifas.",
+      },
+      ru: {
+        name: "Калькулятор рефинансирования кредитов",
+        description:
+          "Сравните текущие долги с одним кредитом на рефинансирование. Узнайте первый платёж, срок погашения, сумму процентов и общую экономию или дополнительные расходы с учётом комиссий.",
+      },
+      sv: {
+        name: "Samla lån – kalkylator för samlingslån",
+        description:
+          "Jämför dina nuvarande skulder med ett samlingslån. Se första månadsbetalningen, återbetalningstiden, räntan och hur mycket du sparar eller betalar extra inklusive avgifter.",
+      },
+      th: {
+        name: "เครื่องคำนวณสินเชื่อรวมหนี้",
+        description:
+          "เปรียบเทียบการผ่อนหนี้เดิมแยกแต่ละก้อนกับการรวมเป็นสินเชื่อก้อนเดียว ดูค่างวดเดือนแรก ระยะเวลาปิดหนี้ ดอกเบี้ยรวม และยอดที่ประหยัดได้หรือต้องจ่ายเพิ่มหลังรวมค่าธรรมเนียม",
+      },
+      tr: {
+        name: "Borç kapatma kredisi hesaplama",
+        description:
+          "Mevcut borçlarınızı tek bir borç kapatma kredisiyle karşılaştırın. İlk ayın ödemesini, vadeyi, faizleri ve masraflar dahil toplam tasarrufu veya ek maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính hợp nhất nợ",
+        description:
+          "So sánh việc trả riêng từng khoản nợ với việc gộp thành một khoản vay. Xem số tiền trả tháng đầu, thời gian trả hết nợ, tổng tiền lãi và số tiền tiết kiệm hoặc phải trả thêm sau khi tính phí.",
+      },
+      "zh-CN": {
+        name: "债务整合贷款计算器",
+        description:
+          "比较按原计划分别还款和用一笔贷款整合债务的成本。查看首月还款额、还清时间、总利息，以及计入手续费后能省多少钱或要多付多少。",
+      },
+      "zh-TW": {
+        name: "債務整合貸款計算機",
+        description:
+          "比較原有債務分別還款與整合成一筆貸款的成本。試算首月還款金額、清償時間、總利息，以及計入手續費後能省下或要多付的金額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "debt-payoff-calculator",
+      "balance-transfer-calculator",
+      "loan-comparison-calculator",
+      "refinance-calculator",
+    ],
+  },
+  {
     slug: "debt-payoff-calculator",
     category: "finance",
     icon: "landmark",
@@ -291239,6 +291378,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["display-tests"],
+  },
+  "debt-consolidation-calculator": {
+    slug: "debt-consolidation-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "debt consolidation calculator",
+      "consolidation loan",
+      "combine debts",
+      "credit card consolidation",
+      "monthly payment",
+      "debt payoff",
+      "interest savings",
+      "origination fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توحيد الديون",
+        description:
+          "قارن سداد ديونك الحالية بجمعها في قرض واحد. اطّلع على القسط الشهري الأول ومدة السداد والفائدة وإجمالي التوفير أو التكلفة الإضافية بعد الرسوم.",
+      },
+      de: {
+        name: "Kredite zusammenlegen",
+        description:
+          "Vergleiche deine laufenden Schulden mit einem Umschuldungskredit. Sieh die erste Monatsrate, Laufzeit, Zinsen und die Ersparnis oder Mehrkosten einschließlich Gebühren.",
+      },
+      en: {
+        name: "Debt Consolidation Calculator",
+        description:
+          "Compare your current debts with one consolidation loan. See the first monthly payment, payoff time, interest and total savings or extra cost after fees.",
+      },
+      es: {
+        name: "Calculadora de reunificación de deudas",
+        description:
+          "Compara tus deudas actuales con un préstamo de reunificación. Consulta la primera cuota, el plazo de pago, los intereses y el ahorro o coste adicional tras las comisiones.",
+      },
+      fr: {
+        name: "Simulateur de regroupement de crédits",
+        description:
+          "Comparez vos dettes actuelles avec un prêt unique. Consultez la première mensualité, la durée de remboursement, les intérêts et les économies ou le surcoût après frais.",
+      },
+      he: {
+        name: "מחשבון איחוד הלוואות",
+        description:
+          "השוו בין החובות הקיימים להלוואה אחת לאיחוד חובות. בדקו את ההחזר החודשי הראשון, תקופת ההחזר, הריבית והחיסכון או העלות הנוספת לאחר עמלות.",
+      },
+      hi: {
+        name: "डेट कंसोलिडेशन कैलकुलेटर",
+        description:
+          "मौजूदा कर्ज़ों को अलग-अलग चुकाने और एक ही लोन में मिलाने की तुलना करें। पहली मासिक किस्त, कर्ज़ चुकाने का समय, ब्याज और फ़ीस के बाद कुल बचत या अतिरिक्त खर्च देखें।",
+      },
+      id: {
+        name: "Kalkulator Konsolidasi Utang",
+        description:
+          "Bandingkan utang saat ini dengan satu pinjaman konsolidasi. Lihat cicilan bulan pertama, waktu pelunasan, bunga, dan total penghematan atau biaya tambahan setelah memperhitungkan biaya awal.",
+      },
+      it: {
+        name: "Calcolatore per il consolidamento debiti",
+        description:
+          "Confronta i debiti attuali con un unico prestito di consolidamento. Verifica la prima rata, la durata, gli interessi e il risparmio o il costo extra incluse le spese.",
+      },
+      ja: {
+        name: "おまとめローン返済シミュレーション",
+        description:
+          "現在の借入を別々に返済する場合と、ローンを一本化する場合を比較。初月の返済額、完済までの期間、利息総額、諸費用を含めた支払総額の差がわかります。",
+      },
+      ko: {
+        name: "채무통합 대출 계산기",
+        description:
+          "현재 빚을 각각 갚는 경우와 대출 하나로 통합하는 경우를 비교하세요. 첫 달 상환액, 완납 기간, 총이자와 수수료를 포함한 절감액 또는 추가 비용을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penyatuan Hutang",
+        description:
+          "Bandingkan hutang semasa dengan satu pinjaman penyatuan hutang. Semak ansuran bulan pertama, tempoh bayaran balik, faedah dan jumlah penjimatan atau kos tambahan selepas mengambil kira fi.",
+      },
+      nl: {
+        name: "Leningen samenvoegen en je besparing berekenen",
+        description:
+          "Vergelijk je huidige schulden met één nieuwe lening. Bekijk het eerste maandbedrag, de looptijd, de rente en je totale besparing of meerkosten inclusief afsluitkosten.",
+      },
+      no: {
+        name: "Kalkulator for å samle lån",
+        description:
+          "Sammenlign dagens gjeld med ett refinansieringslån. Se første månedsbeløp, nedbetalingstid, renter og hvor mye du sparer eller betaler ekstra når gebyrene er med.",
+      },
+      pl: {
+        name: "Kalkulator kredytu konsolidacyjnego",
+        description:
+          "Porównaj obecne zobowiązania z jednym kredytem konsolidacyjnym. Sprawdź pierwszą ratę, czas spłaty, odsetki i łączne oszczędności lub dodatkowy koszt po uwzględnieniu opłat.",
+      },
+      pt: {
+        name: "Simulador de consolidação de dívidas",
+        description:
+          "Compare suas dívidas atuais com um único empréstimo. Confira a primeira parcela, o prazo, os juros e a economia ou o custo extra após as tarifas.",
+      },
+      ru: {
+        name: "Калькулятор рефинансирования кредитов",
+        description:
+          "Сравните текущие долги с одним кредитом на рефинансирование. Узнайте первый платёж, срок погашения, сумму процентов и общую экономию или дополнительные расходы с учётом комиссий.",
+      },
+      sv: {
+        name: "Samla lån – kalkylator för samlingslån",
+        description:
+          "Jämför dina nuvarande skulder med ett samlingslån. Se första månadsbetalningen, återbetalningstiden, räntan och hur mycket du sparar eller betalar extra inklusive avgifter.",
+      },
+      th: {
+        name: "เครื่องคำนวณสินเชื่อรวมหนี้",
+        description:
+          "เปรียบเทียบการผ่อนหนี้เดิมแยกแต่ละก้อนกับการรวมเป็นสินเชื่อก้อนเดียว ดูค่างวดเดือนแรก ระยะเวลาปิดหนี้ ดอกเบี้ยรวม และยอดที่ประหยัดได้หรือต้องจ่ายเพิ่มหลังรวมค่าธรรมเนียม",
+      },
+      tr: {
+        name: "Borç kapatma kredisi hesaplama",
+        description:
+          "Mevcut borçlarınızı tek bir borç kapatma kredisiyle karşılaştırın. İlk ayın ödemesini, vadeyi, faizleri ve masraflar dahil toplam tasarrufu veya ek maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính hợp nhất nợ",
+        description:
+          "So sánh việc trả riêng từng khoản nợ với việc gộp thành một khoản vay. Xem số tiền trả tháng đầu, thời gian trả hết nợ, tổng tiền lãi và số tiền tiết kiệm hoặc phải trả thêm sau khi tính phí.",
+      },
+      "zh-CN": {
+        name: "债务整合贷款计算器",
+        description:
+          "比较按原计划分别还款和用一笔贷款整合债务的成本。查看首月还款额、还清时间、总利息，以及计入手续费后能省多少钱或要多付多少。",
+      },
+      "zh-TW": {
+        name: "債務整合貸款計算機",
+        description:
+          "比較原有債務分別還款與整合成一筆貸款的成本。試算首月還款金額、清償時間、總利息，以及計入手續費後能省下或要多付的金額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "debt-payoff-calculator",
+      "balance-transfer-calculator",
+      "loan-comparison-calculator",
+      "refinance-calculator",
+    ],
   },
   "debt-payoff-calculator": {
     slug: "debt-payoff-calculator",

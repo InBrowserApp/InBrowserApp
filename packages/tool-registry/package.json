@@ -407,6 +407,7 @@
     "@tool/dcp-package-checker": "workspace:*",
     "@tool/dds-ktx2-viewer": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",
+    "@tool/debt-consolidation-calculator": "workspace:*",
     "@tool/debt-payoff-calculator": "workspace:*",
     "@tool/debt-to-equity-ratio-calculator": "workspace:*",
     "@tool/debt-to-income-ratio-calculator": "workspace:*",

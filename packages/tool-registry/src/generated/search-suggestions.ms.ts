@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Penyatuan Hutang",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pelunasan Hutang: Bola Salji dan Avalanche",
     slug: "debt-payoff-calculator",
   },

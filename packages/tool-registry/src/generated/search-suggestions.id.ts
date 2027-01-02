@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Konsolidasi Utang",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pelunasan Utang: Snowball dan Avalanche",
     slug: "debt-payoff-calculator",
   },

@@ -36802,6 +36802,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "debt-consolidation-calculator",
+    language: "ar",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "de",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "en",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "es",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "fr",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "he",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "hi",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "id",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "it",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "ja",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "ko",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "ms",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "nl",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "no",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "pl",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "pt",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "ru",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "sv",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "th",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "tr",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "vi",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "debt-consolidation-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "debt-payoff-calculator",
     language: "ar",
   },

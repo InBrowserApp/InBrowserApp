@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore per il consolidamento debiti",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore debiti: palla di neve o valanga",
     slug: "debt-payoff-calculator",
   },
