@@ -18,7 +18,7 @@
   "equal": "Jonksiyon sıcaklığı tam sınırda. Pay kalmadı.",
   "above": "Tahmini jonksiyon sıcaklığı sınırı aşıyor.",
   "empty": "Gerekli beş değeri girin.",
-  "positive": "0’dan büyük ve {max}’e eşit veya daha küçük bir sayı girin. Virgülden sonra en fazla {digits} basamak kullanın.",
+  "positive": "0’dan büyük, en fazla {max} olan bir sayı girin. Virgülden sonra en fazla {digits} basamak kullanın.",
   "resistance": "0 ile 10000 arasında bir sayı girin. Virgülden sonra en fazla dört basamak kullanın.",
   "temperature": "−273,15 ile 1000 °C arasında bir sıcaklık girin. Virgülden sonra en fazla dört basamak kullanın.",
   "example": "Örnek yükle",

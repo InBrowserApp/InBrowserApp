@@ -18,7 +18,7 @@
   "equal": "Suhu simpang tepat pada had tanpa sebarang margin.",
   "above": "Anggaran suhu simpang melebihi had.",
   "empty": "Masukkan kelima-lima nilai yang diperlukan.",
-  "positive": "Masukkan nombor melebihi 0 hingga {max} dengan maksimum {digits} t{digits} perpuluhan.",
+  "positive": "Masukkan nombor melebihi 0 hingga {max} dengan maksimum {digits} tempat perpuluhan.",
   "resistance": "Masukkan nombor dari 0 hingga 10000 dengan maksimum empat tempat perpuluhan.",
   "temperature": "Masukkan suhu dari −273.15 hingga 1000 °C dengan maksimum empat tempat perpuluhan.",
   "example": "Muatkan contoh",
